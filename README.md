@@ -31,9 +31,9 @@ Spoken endings (ಕೊಡ್ತಿರಾ, ಬರ್ತಿರಾ, ಇದಿಯಾ
 Small data, so unfamiliar words can fail. Voice translation (speech recognition + text-to-speech around this model) is the next step.
 
 ## License
-Code: MIT License 
-Dataset: CC BY-SA 4.0. 
-The fine-tuned model is a derivative of Sarvam-1 and follows the [Sarvam AI Research License](https://huggingface.co/sarvamai/sarvam-1/blob/main/LICENSE.md) (non-commercial and research use only).
+- Code: MIT License. 
+- Dataset: CC BY-SA 4.0. 
+- The fine-tuned model is a derivative of Sarvam-1 and follows the [Sarvam AI Research License](https://huggingface.co/sarvamai/sarvam-1/blob/main/LICENSE.md) (non-commercial and research use only).
 
 ## Credits
 Data reviewed and corrected by Rekha Nuggehalli Sundrakrishna. Built with Hugging Face Transformers, PEFT, bitsandbytes and Google Colab. Base model: Sarvam-1 by Sarvam AI.
