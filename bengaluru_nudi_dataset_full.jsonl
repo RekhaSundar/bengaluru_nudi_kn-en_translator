@@ -1,0 +1,843 @@
+{"prompt": "Where is the nearest bus stop?", "completion": "ಹತ್ರ ಬಸ್ ಸ್ಟಾಪ್ ಎಲ್ಲಿದೆ?"}
+{"prompt": "Does this bus go to Jayanagar?", "completion": "ಈ ಬಸ್ ಜಯನಗರಕ್ಕೆ ಹೋಗುತ್ತಾ?"}
+{"prompt": "Please stop here.", "completion": "ಇಲ್ಲಿ ನಿಲ್ಲಿಸಿ."}
+{"prompt": "How much will it come to?", "completion": "ಎಷ್ಟು ಆಗುತ್ತೆ?"}
+{"prompt": "Please put the meter on.", "completion": "ಮೀಟರ್ ಹಾಕಿ."}
+{"prompt": "I need to go to Indiranagar.", "completion": "ನಾನು ಇಂದಿರಾನಗರಕ್ಕೆ ಹೋಗಬೇಕು."}
+{"prompt": "How much for one kilo of tomatoes?", "completion": "ಒಂದು ಕೇಜಿ ಟೊಮೇಟೋ ಎಷ್ಟು?"}
+{"prompt": "Please give me half a kilo.", "completion": "ಅರ್ಧ ಕೇಜಿ ಕೊಡಿ."}
+{"prompt": "That is too expensive, please reduce it a little.", "completion": "ಇದು ತುಂಬಾ ಜಾಸ್ತಿ, ಸ್ವಲ್ಪ ಕಡಿಮೆ ಮಾಡಿ."}
+{"prompt": "Do you have change?", "completion": "ಚಿಲ್ಲರೆ ಇದಿಯಾ?"}
+{"prompt": "I am looking for a house to rent.", "completion": "ನಾನು ಬಾಡಿಗೆಗೆ ಮನೆ ಹುಡುಕುತ್ತಿದಿನಿ."}
+{"prompt": "How much is the monthly rent?", "completion": "ತಿಂಗಳ ಬಾಡಿಗೆ ಎಷ್ಟು?"}
+{"prompt": "How much advance do I have to pay?", "completion": "ಅಡ್ವಾನ್ಸ್ ಎಷ್ಟು ಕೊಡಬೇಕು?"}
+{"prompt": "Does water come all day?", "completion": "ನೀರು ದಿನಪೂರ್ತಿ ಬರುತ್ತಾ?"}
+{"prompt": "I have had a fever since yesterday.", "completion": "ನನಗೆ ನೆನ್ನೆಯಿಂದ ಜ್ವರ ಇದೆ."}
+{"prompt": "I need to see a doctor.", "completion": "ನಾನು ಡಾಕ್ಟರ್ನ ನೋಡಬೇಕು."}
+{"prompt": "Do you have this medicine?", "completion": "ಈ ಮೆಡಿಸಿನ್ ನಿಮ್ಮ ಹತ್ರ ಇದಿಯಾ?"}
+{"prompt": "How many times a day should I take this?", "completion": "ಇದನ್ನ ದಿನಕ್ಕೆ ಎಷ್ಟು ಸಲ ತೊಗೋಬೇಕು?"}
+{"prompt": "Is there a medical shop nearby?", "completion": "ಹತ್ತಿರ ಮೆಡಿಕಲ್ ಶಾಪ್ ಇದಿಯಾ?"}
+{"prompt": "Go straight and turn left.", "completion": "ಸ್ಟ್ರೈಟ್ ಹೋಗಿ, ಲೆಫ್ಟ್ ತಿರುಗಿ."}
+{"prompt": "Please deliver it to this address.", "completion": "ಈ ಅಡ್ರೆಸ್‌ಗೆ ತಂದು ಕೊಡಿ."}
+{"prompt": "I don't understand Kannada. Please speak slowly.", "completion": "ನನಗೆ ಕನ್ನಡ ಅರ್ಥ ಆಗಲ್ಲ. ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಮಾತಾಡಿ."}
+{"prompt": "I am learning Kannada.", "completion": "ನಾನು ಕನ್ನಡ ಕಲೀತಾಯಿದಿನಿ."}
+{"prompt": "Could you please repeat that?", "completion": "ಇನ್ನೊಂದ್ಸಲ ಹೇಳ್ತಿರಾ?"}
+{"prompt": "Thank you very much.", "completion": "ತುಂಬಾ ಥ್ಯಾಂಕ್ಸ್."}
+{"prompt": "Which auto stand is nearest to here?", "completion": "ಇಲ್ಲಿಂದ ಹತ್ರ ಇರೋ ಆಟೋ ಸ್ಟ್ಯಾಂಡ್ ಎಲ್ಲಿದೆ?"}
+{"prompt": "How much to Whitefield from here?", "completion": "ಇಲ್ಲಿಂದ ವೈಟ್‌ಫೀಲ್ಡ್‌ಗೆ ಎಷ್ಟು?"}
+{"prompt": "Can you go to Sarjapur Road?", "completion": "ಸರ್ಜಾಪುರ ರೋಡ್‌ಗೆ ಬರ್ತಿರಾ?"}
+{"prompt": "Please use the meter.", "completion": "ಮೀಟರ್ ಹಾಕಿ."}
+{"prompt": "Is the meter broken?", "completion": "ಮೀಟರ್ ಹಾಳಾಗಿದ್ಯಾ?"}
+{"prompt": "Can you give me a receipt?", "completion": "ರಿಸೀಟ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "I need to reach there in ten minutes.", "completion": "ನಾನು ಹತ್ತು ನಿಮಿಷದಲ್ಲಿ ಅಲ್ಲಿಗೆ ತಲುಪ್ಬೇಕು."}
+{"prompt": "Can you take me to the nearest ATM?", "completion": "ಹತ್ರ ಇರೋ ಎಟಿಎಂಗೆ ಬರ್ತಿರಾ?"}
+{"prompt": "Please avoid the traffic.", "completion": "ಟ್ರಾಫಿಕ್ ಇಲ್ಲದ ದಾರೀಲಿ ಹೋಗಿ."}
+{"prompt": "How much extra for luggage?", "completion": "ಲಗೇಜ್‌ಗೆ ಎಕ್ಸ್ಟ್ರಾ ಎಷ್ಟು?"}
+{"prompt": "Can you drop me at the entrance?", "completion": "ನನ್ನ ಎಂಟ್ರೆನ್ಸ್ ಹತ್ರ ಬಿಡ್ತಿರಾ?"}
+{"prompt": "Is there a night charge?", "completion": "ನೈಟ್ ಚಾರ್ಜ್ ಇದಿಯಾ?"}
+{"prompt": "Can I book an auto for later?", "completion": "ಆಮೇಲೆ ಆಟೋ ಬುಕ್ ಮಾಡ್ಬೋದಾ?"}
+{"prompt": "What is your vehicle number?", "completion": "ನಿಮ್ಮ ಗಾಡಿ ನಂಬರ್ ಎಷ್ಟು?"}
+{"prompt": "Can you give me your phone number?", "completion": "ನಿಮ್ಮ ಫೋನ್ ನಂಬರ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Is this cab air-conditioned?", "completion": "ಈ ಕ್ಯಾಬ್‌ನಲ್ಲಿ ಎಸಿ ಇದಿಯಾ?"}
+{"prompt": "Can you play some music?", "completion": "ಸ್ವಲ್ಪ ಮ್ಯೂಸಿಕ್ ಹಾಕ್ತಿರಾ?"}
+{"prompt": "Please take the fastest route.", "completion": "ಬೇಗ ಹೋಗೋ ದಾರೀಲಿ ಹೋಗಿ."}
+{"prompt": "I am in a hurry.", "completion": "ನನಗೆ ಅರ್ಜೆಂಟ್ ಇದೆ."}
+{"prompt": "Can you wait while I make a quick call?", "completion": "ನಾನು ಒಂದು ಫೋನ್ ಮಾಡ್ಬೇಕು, ಸ್ವಲ್ಪ ಕಾಯ್ತಿರಾ?"}
+{"prompt": "Is the bus stop far?", "completion": "ಬಸ್ ಸ್ಟಾಪ್ ದೂರ ಇದಿಯಾ?"}
+{"prompt": "When does the next bus arrive?", "completion": "ನೆಕ್ಸ್ಟ್ ಬಸ್ ಯಾವಾಗ ಬರುತ್ತೆ?"}
+{"prompt": "How many stops to Indiranagar?", "completion": "ಇಂದಿರಾನಗರಕ್ಕೆ ಎಷ್ಟು ಸ್ಟಾಪ್?"}
+{"prompt": "Is this bus air-conditioned?", "completion": "ಈ ಬಸ್‌ನಲ್ಲಿ ಎಸಿ ಇದಿಯಾ?"}
+{"prompt": "Can I get a return ticket?", "completion": "ರಿಟರ್ನ್ ಟಿಕೆಟ್ ತೊಗೋಬೋದಾ?"}
+{"prompt": "How much is a monthly pass?", "completion": "ಮಂತ್ಲಿ ಪಾಸ್ ಎಷ್ಟು?"}
+{"prompt": "Is there a student discount?", "completion": "ಸ್ಟೂಡೆಂಟ್ ಡಿಸ್ಕೌಂಟ್ ಇದಿಯಾ?"}
+{"prompt": "Does this bus go to the airport?", "completion": "ಈ ಬಸ್ ಏರ್‌ಪೋರ್ಟ್‌ಗೆ ಹೋಗುತ್ತಾ?"}
+{"prompt": "Can I bring luggage on the bus?", "completion": "ಬಸ್‌ನಲ್ಲಿ ಲಗೇಜ್ ತರ್ಬೋದಾ?"}
+{"prompt": "Is there a ladies seat?", "completion": "ಲೇಡೀಸ್ ಸೀಟ್ ಇದಿಯಾ?"}
+{"prompt": "Can I reserve a seat?", "completion": "ಸೀಟ್ ರಿಸರ್ವ್ ಮಾಡ್ಬೋದಾ?"}
+{"prompt": "Where do I buy the ticket?", "completion": "ಟಿಕೆಟ್ ಎಲ್ಲಿ ತೊಗೋಬೇಕು?"}
+{"prompt": "Is the bus on time?", "completion": "ಬಸ್ ಟೈಮ್‌ಗೆ ಸರಿಯಾಗಿ ಬರುತ್ತಾ?"}
+{"prompt": "Can you tell me when to get off?", "completion": "ಯಾವಾಗ ಇಳೀಬೇಕು ಅಂತ ಹೇಳ್ತಿರಾ?"}
+{"prompt": "Is there a bus to Marathahalli?", "completion": "ಮಾರತ್‌ಹಳ್ಳಿಗೆ ಬಸ್ ಇದಿಯಾ?"}
+{"prompt": "How much is a single journey ticket?", "completion": "ಒಂದು ಟ್ರಿಪ್‌ಗೆ ಟಿಕೆಟ್ ಎಷ್ಟು?"}
+{"prompt": "Where is the metro station?", "completion": "ಮೆಟ್ರೋ ಸ್ಟೇಷನ್ ಎಲ್ಲಿದೆ?"}
+{"prompt": "How much is a metro card?", "completion": "ಮೆಟ್ರೋ ಕಾರ್ಡ್ ಎಷ್ಟು?"}
+{"prompt": "Can I buy a day pass?", "completion": "ಡೇ ಪಾಸ್ ತೊಗೋಬೋದಾ?"}
+{"prompt": "Which line goes to Vidhana Soudha?", "completion": "ವಿಧಾನಸೌಧಕ್ಕೆ ಯಾವ ಲೈನ್ ಹೋಗುತ್ತೆ?"}
+{"prompt": "Is this the right platform for Yeshwantpur?", "completion": "ಯಶವಂತಪುರಕ್ಕೆ ಇದೇ ಪ್ಲಾಟ್‌ಫಾರ್ಮಾ?"}
+{"prompt": "How often do trains come?", "completion": "ಎಷ್ಟು ಟೈಮ್‌ಗೊಮ್ಮೆ ಟ್ರೈನ್ ಬರುತ್ತೆ?"}
+{"prompt": "Is there a metro to the airport?", "completion": "ಏರ್‌ಪೋರ್ಟ್‌ಗೆ ಮೆಟ್ರೋ ಇದಿಯಾ?"}
+{"prompt": "Can I bring a cycle on the metro?", "completion": "ಮೆಟ್ರೋದಲ್ಲಿ ಸೈಕಲ್ ತರ್ಬೋದಾ?"}
+{"prompt": "How long is the journey to Silk Board?", "completion": "ಸಿಲ್ಕ್ ಬೋರ್ಡ್‌ಗೆ ಹೋಗೋಕೆ ಎಷ್ಟು ಹೊತ್ತು ಆಗುತ್ತೆ?"}
+{"prompt": "Can I exit at any station?", "completion": "ಯಾವ ಸ್ಟೇಷನ್‌ನಲ್ಲಿ ಬೇಕಾದ್ರೂ ಇಳೀಬೋದಾ?"}
+{"prompt": "How much for a child ticket?", "completion": "ಮಕ್ಕಳ ಟಿಕೆಟ್ ಎಷ್ಟು?"}
+{"prompt": "Is the metro crowded at this time?", "completion": "ಈ ಟೈಮ್‌ನಲ್ಲಿ ಮೆಟ್ರೋದಲ್ಲಿ ತುಂಬಾ ರಶ್ ಇರುತ್ತಾ?"}
+{"prompt": "Can I use my phone on the metro?", "completion": "ಮೆಟ್ರೋದಲ್ಲಿ ಫೋನ್ ಯೂಸ್ ಮಾಡ್ಬೋದಾ?"}
+{"prompt": "How much for two kilos of carrots?", "completion": "ಎರಡು ಕೇಜಿ ಕ್ಯಾರೆಟ್ ಎಷ್ಟು?"}
+{"prompt": "Are these mangoes ripe?", "completion": "ಈ ಮಾವಿನಹಣ್ಣು ಚೆನ್ನಾಗಿ ಹಣ್ಣಾಗಿದಿಯಾ?"}
+{"prompt": "Can you give me a kilo of bananas?", "completion": "ಒಂದು ಕೇಜಿ ಬಾಳೆಹಣ್ಣು ಕೊಡ್ತಿರಾ?"}
+{"prompt": "How much for a bunch of coriander?", "completion": "ಒಂದು ಕಟ್ಟು ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು ಎಷ್ಟು?"}
+{"prompt": "Are these potatoes good quality?", "completion": "ಈ ಆಲೂಗಡ್ಡೆ ಚೆನ್ನಾಗಿದ್ಯಾ?"}
+{"prompt": "Can you give me the cheapest vegetables?", "completion": "ಎಲ್ಲಕ್ಕಿಂತ ಕಡಿಮೆ ರೇಟ್ ಇರೋ ತರಕಾರಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "How much for a papaya?", "completion": "ಒಂದು ಪಪ್ಪಾಯ ಎಷ್ಟು?"}
+{"prompt": "Are these grapes fresh?", "completion": "ಈ ದ್ರಾಕ್ಷಿ ಫ್ರೆಶ್ ಆಗಿದ್ಯಾ?"}
+{"prompt": "Can you give me a mix of vegetables?", "completion": "ಎಲ್ಲಾ ತರಕಾರಿ ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಮಿಕ್ಸ್ ಮಾಡಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "How much for a watermelon?", "completion": "ಒಂದು ಕಲ್ಲಂಗಡಿ ಹಣ್ಣು ಎಷ್ಟು?"}
+{"prompt": "Are these lemons good for juice?", "completion": "ಈ ನಿಂಬೆಹಣ್ಣು ಜ್ಯೂಸ್‌ಗೆ ಚೆನ್ನಾಗಿರುತ್ತಾ?"}
+{"prompt": "Can you give me organic vegetables?", "completion": "ಆರ್ಗ್ಯಾನಿಕ್ ತರಕಾರಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "How much for a bottle of honey?", "completion": "ಒಂದು ಬಾಟಲ್ ಜೇನುತುಪ್ಪ ಎಷ್ಟು?"}
+{"prompt": "Are these eggs fresh?", "completion": "ಈ ಮೊಟ್ಟೆ ಫ್ರೆಶ್ ಆಗಿದ್ಯಾ?"}
+{"prompt": "Can you give me free samples?", "completion": "ಫ್ರೀ ಸ್ಯಾಂಪಲ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "How much for a kilo of dal?", "completion": "ಒಂದು ಕೇಜಿ ಬೇಳೆ ಎಷ್ಟು?"}
+{"prompt": "Are these spices fresh?", "completion": "ಈ ಮಸಾಲೆ ಫ್ರೆಶ್ ಆಗಿದ್ಯಾ?"}
+{"prompt": "Can you give me a discount on bulk purchase?", "completion": "ಜಾಸ್ತಿ ತೊಗೊಂಡ್ರೆ ಡಿಸ್ಕೌಂಟ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "How much for a liter of oil?", "completion": "ಒಂದು ಲೀಟರ್ ಎಣ್ಣೆ ಎಷ್ಟು?"}
+{"prompt": "Can you give me the best quality rice?", "completion": "ಬೆಸ್ಟ್ ಕ್ವಾಲಿಟಿ ಅಕ್ಕಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "How much for a packet of sugar?", "completion": "ಒಂದು ಪ್ಯಾಕೆಟ್ ಸಕ್ಕರೆ ಎಷ್ಟು?"}
+{"prompt": "Are these biscuits fresh?", "completion": "ಈ ಬಿಸ್ಕೆಟ್ ಫ್ರೆಶ್ ಆಗಿದ್ಯಾ?"}
+{"prompt": "Can you give me a kilo of coffee powder?", "completion": "ಒಂದು ಕೇಜಿ ಕಾಫಿ ಪುಡಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "How much for a bottle of juice?", "completion": "ಒಂದು ಬಾಟಲ್ ಜ್ಯೂಸ್ ಎಷ್ಟು?"}
+{"prompt": "Are these chocolates imported?", "completion": "ಈ ಚಾಕೊಲೇಟ್ ಇಂಪೋರ್ಟೆಡಾ?"}
+{"prompt": "Can you give me a kilo of peanuts?", "completion": "ಒಂದು ಕೇಜಿ ಕಡಲೆಕಾಯಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "How much for a liter of milk?", "completion": "ಒಂದು ಲೀಟರ್ ಹಾಲು ಎಷ್ಟು?"}
+{"prompt": "Is this curd fresh?", "completion": "ಈ ಮೊಸರು ಫ್ರೆಶ್ ಆಗಿದ್ಯಾ?"}
+{"prompt": "Can you give me 250 grams of paneer?", "completion": "ಇನ್ನೂರೈವತ್ತು ಗ್ರಾಂ ಪನೀರ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "How much for a packet of butter?", "completion": "ಒಂದು ಪ್ಯಾಕೆಟ್ ಬೆಣ್ಣೆ ಎಷ್ಟು?"}
+{"prompt": "Have pesticides been used on these vegetables?", "completion": "ಈ ತರ್ಕಾರಿಗೆ ಪೆಸ್ಟಿಸೈಡ್ ಹಾಕಿದಾರಾ?"}
+{"prompt": "Can you give me a kilo of ginger?", "completion": "ಒಂದು ಕೇಜಿ ಶುಂಠಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "How much for a bunch of mint?", "completion": "ಒಂದು ಕಟ್ಟು ಪುದೀನ ಎಷ್ಟು?"}
+{"prompt": "Can you give me a kilo of garlic?", "completion": "ಒಂದು ಕೇಜಿ ಬೆಳ್ಳುಳ್ಳಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "How much for a packet of salt?", "completion": "ಒಂದು ಪ್ಯಾಕೆಟ್ ಉಪ್ಪು ಎಷ್ಟು?"}
+{"prompt": "Are these mushrooms fresh?", "completion": "ಈ ಮಶ್ರೂಮ್ ಫ್ರೆಶ್ ಆಗಿದ್ಯಾ?"}
+{"prompt": "Can you give me a kilo of beetroot?", "completion": "ಒಂದು ಕೇಜಿ ಬೀಟ್ರೂಟ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "How much for half a papaya?", "completion": "ಅರ್ಧ ಪಪ್ಪಾಯ ಎಷ್ಟು?"}
+{"prompt": "Is this pumpkin good for sambar?", "completion": "ಈ ಕುಂಬಳಕಾಯಿ ಸಾಂಬಾರ್‌ಗೆ ಚೆನ್ನಾಗಿರುತ್ತಾ?"}
+{"prompt": "Can you give me a kilo of beans?", "completion": "ಒಂದು ಕೇಜಿ ಬೀನ್ಸ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "How much for a bunch of curry leaves?", "completion": "ಒಂದು ಕಟ್ಟು ಕರಿಬೇವು ಎಷ್ಟು?"}
+{"prompt": "Is this capsicum good quality?", "completion": "ಈ ಕ್ಯಾಪ್ಸಿಕಂ ಚೆನ್ನಾಗಿದ್ಯಾ?"}
+{"prompt": "Can you give me a kilo of broccoli?", "completion": "ಒಂದು ಕೇಜಿ ಬ್ರೊಕೊಲಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "How much for a cabbage?", "completion": "ಒಂದು ಕ್ಯಾಬೇಜ್ ಎಷ್ಟು?"}
+{"prompt": "Is this cauliflower fresh?", "completion": "ಈ ಕಾಲಿಫ್ಲವರ್ ಫ್ರೆಶ್ ಆಗಿದ್ಯಾ?"}
+{"prompt": "Can you give me a kilo of spinach?", "completion": "ಒಂದು ಕೇಜಿ ಪಾಲಕ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "How much for a liter of coconut oil?", "completion": "ಒಂದು ಲೀಟರ್ ತೆಂಗಿನೆಣ್ಣೆ ಎಷ್ಟು?"}
+{"prompt": "Can you give me a kilo of cashews?", "completion": "ಒಂದು ಕೇಜಿ ಗೋಡಂಬಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "How much for a packet of raisins?", "completion": "ಒಂದು ಪ್ಯಾಕೆಟ್ ಒಣದ್ರಾಕ್ಷಿ ಎಷ್ಟು?"}
+{"prompt": "Are these dates good quality?", "completion": "ಈ ಖರ್ಜೂರ ಚೆನ್ನಾಗಿದ್ಯಾ?"}
+{"prompt": "How much for a bottle of vinegar?", "completion": "ಒಂದು ಬಾಟಲ್ ವಿನೆಗರ್ ಎಷ್ಟು?"}
+{"prompt": "Are these pickles homemade?", "completion": "ಈ ಉಪ್ಪಿನಕಾಯಿ ಮನೇಲಿ ಮಾಡಿದ್ದಾ?"}
+{"prompt": "How much for a packet of flour?", "completion": "ಒಂದು ಪ್ಯಾಕೆಟ್ ಹಿಟ್ಟು ಎಷ್ಟು?"}
+{"prompt": "How much for a packet of pasta?", "completion": "ಒಂದು ಪ್ಯಾಕೆಟ್ ಪಾಸ್ತಾ ಎಷ್ಟು?"}
+{"prompt": "Can you give me a kilo of semolina?", "completion": "ಒಂದು ಕೇಜಿ ರವೆ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me 100 grams of turmeric powder?", "completion": "ನೂರು ಗ್ರಾಂ ಅರಿಶಿನ ಪುಡಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "How much for a packet of chili powder?", "completion": "ಒಂದು ಪ್ಯಾಕೆಟ್ ಖಾರದ ಪುಡಿ ಎಷ್ಟು?"}
+{"prompt": "Can you give me 100 grams of coriander powder?", "completion": "ನೂರು ಗ್ರಾಂ ಧನಿಯಾ ಪುಡಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "How much for a packet of cumin?", "completion": "ಒಂದು ಪ್ಯಾಕೆಟ್ ಜೀರಿಗೆ ಎಷ್ಟು?"}
+{"prompt": "Can you give me 100 grams of fenugreek?", "completion": "ನೂರು ಗ್ರಾಂ ಮೆಂತ್ಯ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "I am looking for a two-bedroom apartment.", "completion": "ನಾನು ಎರಡು ಬೆಡ್‌ರೂಮ್ ಇರೋ ಅಪಾರ್ಟ್‌ಮೆಂಟ್ ಹುಡುಕುತ್ತಿದಿನಿ."}
+{"prompt": "What is the rent for this flat?", "completion": "ಈ ಫ್ಲಾಟ್ ಬಾಡಿಗೆ ಎಷ್ಟು?"}
+{"prompt": "How much deposit is required?", "completion": "ಡೆಪಾಸಿಟ್ ಎಷ್ಟು ಕೊಡಬೇಕು?"}
+{"prompt": "Is there a maintenance charge?", "completion": "ಮೈಂಟೆನೆನ್ಸ್ ಚಾರ್ಜ್ ಇದಿಯಾ?"}
+{"prompt": "Can I see the flat once more?", "completion": "ಫ್ಲಾಟ್ ಇನ್ನೊಂದ್ಸಲ ನೋಡ್ಬೋದಾ?"}
+{"prompt": "When can I move in?", "completion": "ನಾನು ಯಾವಾಗ ಶಿಫ್ಟ್ ಆಗ್ಬೋದು?"}
+{"prompt": "Is the owner flexible with dates?", "completion": "ಓನರ್ ಡೇಟ್ ಅಡ್ಜಸ್ಟ್ ಮಾಡ್ಕೊಳ್ತಾರಾ?"}
+{"prompt": "Can I negotiate the rent?", "completion": "ಬಾಡಿಗೆ ಬಗ್ಗೆ ಮಾತಾಡ್ಬೋದಾ?"}
+{"prompt": "Is there a garden in the apartment?", "completion": "ಅಪಾರ್ಟ್‌ಮೆಂಟ್‌ನಲ್ಲಿ ಗಾರ್ಡನ್ ಇದಿಯಾ?"}
+{"prompt": "Can I keep pets?", "completion": "ಪೆಟ್ಸ್ ಸಾಕ್ಬೋದಾ?"}
+{"prompt": "Is there a gym in the complex?", "completion": "ಕಾಂಪ್ಲೆಕ್ಸ್‌ನಲ್ಲಿ ಜಿಮ್ ಇದಿಯಾ?"}
+{"prompt": "Is there a swimming pool?", "completion": "ಸ್ವಿಮ್ಮಿಂಗ್ ಪೂಲ್ ಇದಿಯಾ?"}
+{"prompt": "How many parking spaces are available?", "completion": "ಎಷ್ಟು ಪಾರ್ಕಿಂಗ್ ಸ್ಪೇಸ್ ಇದೆ?"}
+{"prompt": "Is there 24-hour security?", "completion": "ಇಪ್ಪತ್ನಾಲ್ಕು ಗಂಟೆ ಸೆಕ್ಯೂರಿಟಿ ಇದಿಯಾ?"}
+{"prompt": "Can I get a written rent agreement?", "completion": "ರೆಂಟ್ ಅಗ್ರಿಮೆಂಟ್ ಬರೆದು ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Is there a power backup?", "completion": "ಪವರ್ ಬ್ಯಾಕಪ್ ಇದಿಯಾ?"}
+{"prompt": "What time does the water come?", "completion": "ಯಾವ ಟೈಮ್‌ಗೆ ನೀರು ಬರುತ್ತೆ?"}
+{"prompt": "Is there a water purifier?", "completion": "ವಾಟರ್ ಪ್ಯೂರಿಫೈಯರ್ ಇದಿಯಾ?"}
+{"prompt": "Can I install a geyser?", "completion": "ಗೀಸರ್ ಹಾಕಿಸ್ಕೋಬೋದಾ?"}
+{"prompt": "Is there internet connectivity?", "completion": "ಇಂಟರ್ನೆಟ್ ಕನೆಕ್ಷನ್ ಇದಿಯಾ?"}
+{"prompt": "Is there a cable TV connection?", "completion": "ಕೇಬಲ್ ಟಿವಿ ಕನೆಕ್ಷನ್ ಇದಿಯಾ?"}
+{"prompt": "Can I install an air conditioner?", "completion": "ಎಸಿ ಹಾಕಿಸ್ಕೋಬೋದಾ?"}
+{"prompt": "Is there a balcony?", "completion": "ಬಾಲ್ಕನಿ ಇದಿಯಾ?"}
+{"prompt": "Can I paint the walls?", "completion": "ಗೋಡೆಗೆ ಪೇಂಟ್ ಮಾಡಿಸ್ಕೋಬೋದಾ?"}
+{"prompt": "Is there a store room?", "completion": "ಸ್ಟೋರ್ ರೂಮ್ ಇದಿಯಾ?"}
+{"prompt": "Can I use the terrace?", "completion": "ಟೆರೇಸ್ ಯೂಸ್ ಮಾಡ್ಬೋದಾ?"}
+{"prompt": "Can guests stay overnight?", "completion": "ಗೆಸ್ಟ್ಸ್ ರಾತ್ರಿ ಉಳ್ಕೊಳ್ಳೋಕೆ ಆಗುತ್ತಾ?"}
+{"prompt": "Is there visitor parking?", "completion": "ವಿಸಿಟರ್ ಪಾರ್ಕಿಂಗ್ ಇದಿಯಾ?"}
+{"prompt": "Can you give me a duplicate key?", "completion": "ಡುಪ್ಲಿಕೇಟ್ ಕೀ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can I call the owner anytime?", "completion": "ಯಾವಾಗ ಬೇಕಾದ್ರೂ ಓನರ್‌ಗೆ ಫೋನ್ ಮಾಡ್ಬೋದಾ?"}
+{"prompt": "I have a severe headache.", "completion": "ನನಗೆ ತುಂಬಾ ತಲೆ ನೋವು ಇದೆ."}
+{"prompt": "I have been coughing for three days.", "completion": "ನನಗೆ ಮೂರು ದಿನದಿಂದ ಕೆಮ್ಮು ಇದೆ."}
+{"prompt": "I have a sore throat.", "completion": "ನನಗೆ ಗಂಟಲು ನೋವು ಇದೆ."}
+{"prompt": "I have a running nose.", "completion": "ನನಗೆ ಮೂಗು ಸೋರ್ತಿದೆ."}
+{"prompt": "I have a fever and chills.", "completion": "ನನಗೆ ಜ್ವರ, ಜೊತೆಗೆ ಚಳಿ ಕೂಡ ಇದೆ."}
+{"prompt": "I have been vomiting.", "completion": "ನನಗೆ ವಾಂತಿ ಆಗ್ತಿದೆ."}
+{"prompt": "I have loose motions.", "completion": "ನನಗೆ ಲೂಸ್ ಮೋಷನ್ ಆಗ್ತಿದೆ."}
+{"prompt": "I have a skin rash.", "completion": "ನನ್ನ ಸ್ಕಿನ್ ಮೇಲೆ ರ್‍ಯಾಶ್ ಆಗಿದೆ."}
+{"prompt": "I have an allergy to dust.", "completion": "ನನಗೆ ಧೂಳಿನ ಅಲರ್ಜಿ ಇದೆ."}
+{"prompt": "I have asthma.", "completion": "ನನಗೆ ಅಸ್ತಮಾ ಇದೆ."}
+{"prompt": "I have high blood pressure.", "completion": "ನನಗೆ ಹೈ ಬಿಪಿ ಇದೆ."}
+{"prompt": "I have diabetes.", "completion": "ನನಗೆ ಶುಗರ್ ಇದೆ."}
+{"prompt": "I have back pain.", "completion": "ನನಗೆ ಬೆನ್ನು ನೋವು ಇದೆ."}
+{"prompt": "I have joint pain.", "completion": "ನನಗೆ ಕೀಲು ನೋವು ಇದೆ."}
+{"prompt": "I am not able to sleep.", "completion": "ನನಗೆ ನಿದ್ದೆ ಬರ್ತಿಲ್ಲ."}
+{"prompt": "I have migraines.", "completion": "ನನಗೆ ಮೈಗ್ರೇನ್ ಇದೆ."}
+{"prompt": "I have a toothache.", "completion": "ನನಗೆ ಹಲ್ಲು ನೋವು ಇದೆ."}
+{"prompt": "I have bleeding gums.", "completion": "ನನ್ನ ವಸಡಿನಿಂದ ರಕ್ತ ಬರ್ತಿದೆ."}
+{"prompt": "I need to see a dentist.", "completion": "ನಾನು ಡೆಂಟಿಸ್ಟ್ ಹತ್ರ ಹೋಗ್ಬೇಕು."}
+{"prompt": "Can I get an appointment today?", "completion": "ಇವತ್ತು ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ ಸಿಗುತ್ತಾ?"}
+{"prompt": "How long will the treatment take?", "completion": "ಟ್ರೀಟ್‌ಮೆಂಟ್‌ಗೆ ಎಷ್ಟು ಹೊತ್ತು ಆಗುತ್ತೆ?"}
+{"prompt": "How much will the treatment cost?", "completion": "ಟ್ರೀಟ್‌ಮೆಂಟ್‌ಗೆ ಎಷ್ಟು ಖರ್ಚಾಗುತ್ತೆ?"}
+{"prompt": "Do you accept insurance?", "completion": "ಇನ್ಶೂರೆನ್ಸ್ ತೊಗೋತಿರಾ?"}
+{"prompt": "Can I get a prescription?", "completion": "ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "How many days of rest do I need?", "completion": "ನಾನು ಎಷ್ಟು ದಿನ ರೆಸ್ಟ್ ತೊಗೋಬೇಕು?"}
+{"prompt": "Can I exercise?", "completion": "ನಾನು ಎಕ್ಸರ್‌ಸೈಜ್ ಮಾಡ್ಬೋದಾ?"}
+{"prompt": "Can I go to work?", "completion": "ನಾನು ಕೆಲಸಕ್ಕೆ ಹೋಗ್ಬೋದಾ?"}
+{"prompt": "Can I eat spicy food?", "completion": "ಖಾರ ತಿನ್ಬೋದಾ?"}
+{"prompt": "Can I drink alcohol?", "completion": "ಡ್ರಿಂಕ್ಸ್ ಮಾಡ್ಬೋದಾ?"}
+{"prompt": "Can I smoke?", "completion": "ಸ್ಮೋಕ್ ಮಾಡ್ಬೋದಾ?"}
+{"prompt": "Can I take a bath?", "completion": "ಸ್ನಾನ ಮಾಡ್ಬೋದಾ?"}
+{"prompt": "Can I go swimming?", "completion": "ಸ್ವಿಮ್ಮಿಂಗ್‌ಗೆ ಹೋಗ್ಬೋದಾ?"}
+{"prompt": "When should I take this medicine?", "completion": "ಈ ಮೆಡಿಸಿನ್ ಯಾವಾಗ ತೊಗೋಬೇಕು?"}
+{"prompt": "Should I take this on an empty stomach?", "completion": "ಇದನ್ನ ಖಾಲಿ ಹೊಟ್ಟೆಲಿ ತೊಗೋಬೇಕಾ?"}
+{"prompt": "Can I take this with milk?", "completion": "ಇದನ್ನ ಹಾಲಿನ ಜೊತೆ ತೊಗೋಬೋದಾ?"}
+{"prompt": "Are there any side effects?", "completion": "ಸೈಡ್ ಎಫೆಕ್ಟ್ಸ್ ಏನಾದ್ರೂ ಇದಿಯಾ?"}
+{"prompt": "What should I do if I miss a dose?", "completion": "ಡೋಸ್ ಮಿಸ್ ಆದ್ರೆ ಏನು ಮಾಡ್ಬೇಕು?"}
+{"prompt": "Is this medicine safe for children?", "completion": "ಈ ಮೆಡಿಸಿನ್ ಮಕ್ಕಳಿಗೆ ಸೇಫಾ?"}
+{"prompt": "Can I take this with other medicines?", "completion": "ಬೇರೆ ಮೆಡಿಸಿನ್ ಜೊತೆ ಇದನ್ನ ತೊಗೋಬೋದಾ?"}
+{"prompt": "How many days should I take this medicine?", "completion": "ಈ ಮೆಡಿಸಿನ್ ಎಷ್ಟು ದಿನ ತೊಗೋಬೇಕು?"}
+{"prompt": "Can I stop taking this medicine?", "completion": "ಈ ಮೆಡಿಸಿನ್ ನಿಲ್ಲಿಸ್ಬೋದಾ?"}
+{"prompt": "Do I need to come back for a follow-up?", "completion": "ಫಾಲೋ ಅಪ್‌ಗೆ ಮತ್ತೆ ಬರ್ಬೇಕಾ?"}
+{"prompt": "How much is this medicine?", "completion": "ಈ ಮೆಡಿಸಿನ್ ಎಷ್ಟು?"}
+{"prompt": "Can you give me a generic version?", "completion": "ಜೆನೆರಿಕ್ ಮೆಡಿಸಿನ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Is there a cheaper alternative?", "completion": "ಇದಕ್ಕಿಂತ ಕಡಿಮೆ ರೇಟ್ ಇರೋದು ಬೇರೆ ಏನಾದ್ರೂ ಇದಿಯಾ?"}
+{"prompt": "Can you give me a larger pack?", "completion": "ದೊಡ್ಡ ಪ್ಯಾಕ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "When does this medicine expire?", "completion": "ಈ ಮೆಡಿಸಿನ್ ಎಕ್ಸ್‌ಪೈರಿ ಡೇಟ್ ಯಾವಾಗ?"}
+{"prompt": "Do you know a good doctor?", "completion": "ಒಳ್ಳೆ ಡಾಕ್ಟರ್ ಯಾರಾದ್ರೂ ಗೊತ್ತಿದ್ರೆ ಹೇಳ್ತಿರಾ?"}
+{"prompt": "Do you know a good hospital?", "completion": "ಒಳ್ಳೆ ಹಾಸ್ಪಿಟಲ್ ಯಾವುದಾದ್ರೂ ಗೊತ್ತಿದ್ರೆ ಹೇಳ್ತಿರಾ?"}
+{"prompt": "How do I get to MG Road?", "completion": "ಎಂ.ಜಿ. ರೋಡ್‌ಗೆ ಹೇಗೆ ಹೋಗೋದು?"}
+{"prompt": "Is MG Road far from here?", "completion": "ಎಂ.ಜಿ. ರೋಡ್ ಇಲ್ಲಿಂದ ದೂರ ಇದಿಯಾ?"}
+{"prompt": "Can you show me the way to Cubbon Park?", "completion": "ಕಬ್ಬನ್ ಪಾರ್ಕ್‌ಗೆ ದಾರಿ ತೋರಿಸ್ತಿರಾ?"}
+{"prompt": "Which direction is Lalbagh?", "completion": "ಲಾಲ್‌ಬಾಗ್ ಯಾವ ಕಡೆ ಇದೆ?"}
+{"prompt": "How far is Vidhana Soudha from here?", "completion": "ಇಲ್ಲಿಂದ ವಿಧಾನಸೌಧ ಎಷ್ಟು ದೂರ?"}
+{"prompt": "Can I walk to Commercial Street?", "completion": "ಕಮರ್ಷಿಯಲ್ ಸ್ಟ್ರೀಟ್‌ಗೆ ನಡ್ಕೊಂಡು ಹೋಗ್ಬೋದಾ?"}
+{"prompt": "How long will it take to reach Brigade Road?", "completion": "ಬ್ರಿಗೇಡ್ ರೋಡ್ ತಲುಪೋಕೆ ಎಷ್ಟು ಹೊತ್ತು ಆಗುತ್ತೆ?"}
+{"prompt": "Is there a shortcut to Koramangala?", "completion": "ಕೋರಮಂಗಳಕ್ಕೆ ಶಾರ್ಟ್‌ಕಟ್ ಇದಿಯಾ?"}
+{"prompt": "Can you tell me the way to the railway station?", "completion": "ರೈಲ್ವೇ ಸ್ಟೇಷನ್‌ಗೆ ದಾರಿ ಹೇಳ್ತಿರಾ?"}
+{"prompt": "Which way is the bus station?", "completion": "ಬಸ್ ಸ್ಟೇಷನ್ ಯಾವ ಕಡೆ ಇದೆ?"}
+{"prompt": "How do I get to the airport?", "completion": "ಏರ್‌ಪೋರ್ಟ್‌ಗೆ ಹೇಗೆ ಹೋಗೋದು?"}
+{"prompt": "Is there a metro station nearby?", "completion": "ಹತ್ರ ಮೆಟ್ರೋ ಸ್ಟೇಷನ್ ಇದಿಯಾ?"}
+{"prompt": "Can you tell me the way to the nearest hospital?", "completion": "ಹತ್ರದ ಹಾಸ್ಪಿಟಲ್‌ಗೆ ದಾರಿ ಹೇಳ್ತಿರಾ?"}
+{"prompt": "Which way is the nearest police station?", "completion": "ಹತ್ರದ ಪೊಲೀಸ್ ಸ್ಟೇಷನ್ ಯಾವ ಕಡೆ ಇದೆ?"}
+{"prompt": "How do I get to the nearest bank?", "completion": "ಹತ್ರದ ಬ್ಯಾಂಕ್‌ಗೆ ಹೇಗೆ ಹೋಗೋದು?"}
+{"prompt": "Is there a post office nearby?", "completion": "ಹತ್ರ ಪೋಸ್ಟ್ ಆಫೀಸ್ ಇದಿಯಾ?"}
+{"prompt": "Can you tell me the way to the nearest ATM?", "completion": "ಹತ್ರದ ಎಟಿಎಂಗೆ ದಾರಿ ಹೇಳ್ತಿರಾ?"}
+{"prompt": "Which way is the nearest mall?", "completion": "ಹತ್ರದ ಮಾಲ್ ಯಾವ ಕಡೆ ಇದೆ?"}
+{"prompt": "How do I get to the nearest restaurant?", "completion": "ಹತ್ರದ ರೆಸ್ಟೋರೆಂಟ್‌ಗೆ ಹೇಗೆ ಹೋಗೋದು?"}
+{"prompt": "Is there a cinema nearby?", "completion": "ಹತ್ರ ಥಿಯೇಟರ್ ಇದಿಯಾ?"}
+{"prompt": "Is there a library nearby?", "completion": "ಹತ್ರ ಲೈಬ್ರರಿ ಇದಿಯಾ?"}
+{"prompt": "Which way is the nearest college?", "completion": "ಹತ್ರದ ಕಾಲೇಜ್ ಯಾವ ಕಡೆ ಇದೆ?"}
+{"prompt": "Is there a government office nearby?", "completion": "ಹತ್ರ ಗವರ್ನಮೆಂಟ್ ಆಫೀಸ್ ಇದಿಯಾ?"}
+{"prompt": "Which way is the nearest temple?", "completion": "ಹತ್ರದ ದೇವಸ್ಥಾನ ಯಾವ ಕಡೆ ಇದೆ?"}
+{"prompt": "Which way is the nearest mosque?", "completion": "ಹತ್ರದ ಮಸೀದಿ ಯಾವ ಕಡೆ ಇದೆ?"}
+{"prompt": "Which way is the nearest church?", "completion": "ಹತ್ರದ ಚರ್ಚ್ ಯಾವ ಕಡೆ ಇದೆ?"}
+{"prompt": "Is there a market nearby?", "completion": "ಹತ್ರ ಮಾರ್ಕೆಟ್ ಇದಿಯಾ?"}
+{"prompt": "Can you tell me the way to the nearest vegetable market?", "completion": "ಹತ್ರದ ತರಕಾರಿ ಮಾರ್ಕೆಟ್‌ಗೆ ದಾರಿ ಹೇಳ್ತಿರಾ?"}
+{"prompt": "I want to order biryani.", "completion": "ನಾನು ಬಿರಿಯಾನಿ ಆರ್ಡರ್ ಮಾಡ್ಬೇಕು."}
+{"prompt": "Can you deliver to this address?", "completion": "ಈ ಅಡ್ರೆಸ್‌ಗೆ ಡೆಲಿವರಿ ಮಾಡ್ತಿರಾ?"}
+{"prompt": "How long will the delivery take?", "completion": "ಡೆಲಿವರಿಗೆ ಎಷ್ಟು ಹೊತ್ತು ಆಗುತ್ತೆ?"}
+{"prompt": "What is the minimum order value?", "completion": "ಮಿನಿಮಮ್ ಆರ್ಡರ್ ಎಷ್ಟು ಇರಬೇಕು?"}
+{"prompt": "Do you have a discount code?", "completion": "ಡಿಸ್ಕೌಂಟ್ ಕೋಡ್ ಇದಿಯಾ?"}
+{"prompt": "Can I pay cash on delivery?", "completion": "ಡೆಲಿವರಿ ಟೈಮ್‌ನಲ್ಲಿ ಕ್ಯಾಶ್ ಕೊಡ್ಬೋದಾ?"}
+{"prompt": "Can I pay by card?", "completion": "ಕಾರ್ಡ್‌ನಲ್ಲಿ ಪೇ ಮಾಡ್ಬೋದಾ?"}
+{"prompt": "Can I pay by UPI?", "completion": "ಯುಪಿಐನಲ್ಲಿ ಪೇ ಮಾಡ್ಬೋದಾ?"}
+{"prompt": "Can I change my order?", "completion": "ನನ್ನ ಆರ್ಡರ್ ಚೇಂಜ್ ಮಾಡ್ಬೋದಾ?"}
+{"prompt": "Can I cancel my order?", "completion": "ನನ್ನ ಆರ್ಡರ್ ಕ್ಯಾನ್ಸಲ್ ಮಾಡ್ಬೋದಾ?"}
+{"prompt": "Can I add more items?", "completion": "ಇನ್ನೂ ಸ್ವಲ್ಪ ಐಟಂ ಸೇರಿಸ್ಬೋದಾ?"}
+{"prompt": "Can I remove some items?", "completion": "ಕೆಲವು ಐಟಂ ತೆಗೀಬೋದಾ?"}
+{"prompt": "Can you make it less spicy?", "completion": "ಸ್ವಲ್ಪ ಖಾರ ಕಡಿಮೆ ಮಾಡ್ತಿರಾ?"}
+{"prompt": "Can you make it more spicy?", "completion": "ಸ್ವಲ್ಪ ಖಾರ ಜಾಸ್ತಿ ಮಾಡ್ತಿರಾ?"}
+{"prompt": "Can you add extra sauce?", "completion": "ಎಕ್ಸ್ಟ್ರಾ ಸಾಸ್ ಹಾಕ್ತಿರಾ?"}
+{"prompt": "Can you add extra cheese?", "completion": "ಎಕ್ಸ್ಟ್ರಾ ಚೀಸ್ ಹಾಕ್ತಿರಾ?"}
+{"prompt": "Can you leave out the onions?", "completion": "ಈರುಳ್ಳಿ ಹಾಕ್ದೆ ಮಾಡ್ತಿರಾ?"}
+{"prompt": "Can you leave out the garlic?", "completion": "ಬೆಳ್ಳುಳ್ಳಿ ಹಾಕ್ದೆ ಮಾಡ್ತಿರಾ?"}
+{"prompt": "Can you use less oil?", "completion": "ಎಣ್ಣೆ ಕಡಿಮೆ ಹಾಕ್ತಿರಾ?"}
+{"prompt": "Can you pack it separately?", "completion": "ಇದನ್ನ ಬೇರೆ ಪ್ಯಾಕ್ ಮಾಡ್ತಿರಾ?"}
+{"prompt": "Can you give extra napkins?", "completion": "ಎಕ್ಸ್ಟ್ರಾ ನ್ಯಾಪ್ಕಿನ್ಸ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give extra spoons?", "completion": "ಎಕ್ಸ್ಟ್ರಾ ಸ್ಪೂನ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "When will my order arrive?", "completion": "ನನ್ನ ಆರ್ಡರ್ ಯಾವಾಗ ಬರುತ್ತೆ?"}
+{"prompt": "Where is my order?", "completion": "ನನ್ನ ಆರ್ಡರ್ ಎಲ್ಲಿದೆ?"}
+{"prompt": "My order is late.", "completion": "ನನ್ನ ಆರ್ಡರ್ ಲೇಟ್ ಆಗಿದೆ."}
+{"prompt": "My order is wrong.", "completion": "ನನ್ನ ಆರ್ಡರ್ ತಪ್ಪಾಗಿದೆ."}
+{"prompt": "My order is damaged.", "completion": "ನನ್ನ ಆರ್ಡರ್ ಹಾಳಾಗಿದೆ."}
+{"prompt": "My order is cold.", "completion": "ನನ್ನ ಆರ್ಡರ್ ತಣ್ಣಗಾಗಿದೆ."}
+{"prompt": "Can you refund my money?", "completion": "ದುಡ್ಡು ರೀಫಂಡ್ ಮಾಡ್ತಿರಾ?"}
+{"prompt": "Can you send my order again?", "completion": "ನನ್ನ ಆರ್ಡರ್ ಮತ್ತೆ ಕಳಿಸ್ತಿರಾ?"}
+{"prompt": "Can you give me a discount on my next order?", "completion": "ಮುಂದಿನ ಆರ್ಡರ್‌ಗೆ ಡಿಸ್ಕೌಂಟ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "I don't understand Kannada very well.", "completion": "ನನಗೆ ಕನ್ನಡ ಚೆನ್ನಾಗಿ ಅರ್ಥ ಆಗಲ್ಲ."}
+{"prompt": "Can you speak a bit slower?", "completion": "ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಮಾತಾಡ್ತಿರಾ?"}
+{"prompt": "I have had a fever since morning.", "completion": "ನನಗೆ ಬೆಳಿಗ್ಗೆಯಿಂದ ಜ್ವರ ಇದೆ."}
+{"prompt": "My child has a fever.", "completion": "ನನ್ನ ಮಗುವಿಗೆ ಜ್ವರ ಇದೆ."}
+{"prompt": "I feel dizzy.", "completion": "ನನಗೆ ತಲೆ ಸುತ್ತು ಬರ್ತಿದೆ."}
+{"prompt": "I can't breathe properly.", "completion": "ನನಗೆ ಸರಿಯಾಗಿ ಉಸಿರಾಡೋಕೆ ಆಗ್ತಿಲ್ಲ."}
+{"prompt": "I need an ambulance.", "completion": "ನನಗೆ ಆಂಬ್ಯುಲೆನ್ಸ್ ಬೇಕು."}
+{"prompt": "Where is the nearest pharmacy?", "completion": "ಹತ್ರ ಮೆಡಿಕಲ್ ಶಾಪ್ ಎಲ್ಲಿದೆ?"}
+{"prompt": "I am allergic to penicillin.", "completion": "ನನಗೆ ಪೆನಿಸಿಲಿನ್ ಅಲರ್ಜಿ ಇದೆ."}
+{"prompt": "I need to get a blood test done.", "completion": "ನಾನು ಬ್ಲಡ್ ಟೆಸ್ಟ್ ಮಾಡಿಸ್ಬೇಕು."}
+{"prompt": "When will the report come?", "completion": "ರಿಪೋರ್ಟ್ ಯಾವಾಗ ಬರುತ್ತೆ?"}
+{"prompt": "Do I need to stay on an empty stomach before the test?", "completion": "ಟೆಸ್ಟ್‌ಗೆ ಮುಂಚೆ ಖಾಲಿ ಹೊಟ್ಟೆಲಿ ಇರ್ಬೇಕಾ?"}
+{"prompt": "How much is the consultation fee?", "completion": "ಕನ್ಸಲ್ಟೇಶನ್ ಫೀಸ್ ಎಷ್ಟು?"}
+{"prompt": "Is the doctor available now?", "completion": "ಡಾಕ್ಟರ್ ಈಗ ಇದಾರಾ?"}
+{"prompt": "How long do I have to wait?", "completion": "ನಾನು ಎಷ್ಟು ಹೊತ್ತು ಕಾಯ್ಬೇಕು?"}
+{"prompt": "Where is the reception?", "completion": "ರಿಸೆಪ್ಷನ್ ಎಲ್ಲಿದೆ?"}
+{"prompt": "I need a medical certificate.", "completion": "ನನಗೆ ಮೆಡಿಕಲ್ ಸರ್ಟಿಫಿಕೇಟ್ ಬೇಕು."}
+{"prompt": "Can I take a tablet for the pain?", "completion": "ನೋವಿಗೆ ಟ್ಯಾಬ್ಲೆಟ್ ತೊಗೋಬೋದಾ?"}
+{"prompt": "I took the medicine, but I still have a fever.", "completion": "ನಾನು ಮೆಡಿಸಿನ್ ತೊಗೊಂಡೆ, ಆದ್ರೂ ಇನ್ನೂ ಜ್ವರ ಇದೆ."}
+{"prompt": "The tap is leaking.", "completion": "ನಲ್ಲಿ ಲೀಕ್ ಆಗ್ತಿದೆ."}
+{"prompt": "There is no water in the tap.", "completion": "ನಲ್ಲಿಲಿ ನೀರು ಬರ್ತಿಲ್ಲ."}
+{"prompt": "The light is not working.", "completion": "ಲೈಟ್ ಕೆಲಸ ಮಾಡ್ತಿಲ್ಲ."}
+{"prompt": "The fan is not working.", "completion": "ಫ್ಯಾನ್ ಕೆಲಸ ಮಾಡ್ತಿಲ್ಲ."}
+{"prompt": "Can you send a plumber?", "completion": "ಪ್ಲಂಬರ್ ಕಳಿಸ್ತಿರಾ?"}
+{"prompt": "Can you send an electrician?", "completion": "ಎಲೆಕ್ಟ್ರೀಷಿಯನ್ ಕಳಿಸ್ತಿರಾ?"}
+{"prompt": "The gas cylinder is empty.", "completion": "ಗ್ಯಾಸ್ ಸಿಲಿಂಡರ್ ಖಾಲಿ ಆಗಿದೆ."}
+{"prompt": "Where do I throw the garbage?", "completion": "ಕಸ ಎಲ್ಲಿ ಹಾಕ್ಬೇಕು?"}
+{"prompt": "What time does the garbage truck come?", "completion": "ಕಸದ ಗಾಡಿ ಯಾವ ಟೈಮ್‌ಗೆ ಬರುತ್ತೆ?"}
+{"prompt": "When do I have to pay the rent?", "completion": "ಬಾಡಿಗೆ ಯಾವಾಗ ಕೊಡ್ಬೇಕು?"}
+{"prompt": "Can I pay the rent by UPI?", "completion": "ಬಾಡಿಗೆ ಯುಪಿಐನಲ್ಲಿ ಕೊಡ್ಬೋದಾ?"}
+{"prompt": "How many days' notice do I have to give before leaving?", "completion": "ಮನೆ ಖಾಲಿ ಮಾಡೋಕೆ ಎಷ್ಟು ದಿನ ಮುಂಚೆ ಹೇಳ್ಬೇಕು?"}
+{"prompt": "When will I get my deposit back?", "completion": "ಡೆಪಾಸಿಟ್ ವಾಪಸ್ ಯಾವಾಗ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Is the house furnished?", "completion": "ಮನೇಲಿ ಫರ್ನಿಚರ್ ಇದಿಯಾ?"}
+{"prompt": "Do you rent to bachelors?", "completion": "ಬ್ಯಾಚುಲರ್ಸ್‌ಗೆ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Which floor is the flat on?", "completion": "ಫ್ಲಾಟ್ ಯಾವ ಫ್ಲೋರ್‌ನಲ್ಲಿ ಇದೆ?"}
+{"prompt": "Is there a lift?", "completion": "ಲಿಫ್ಟ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have a table for two?", "completion": "ಇಬ್ಬರಿಗೆ ಟೇಬಲ್ ಇದಿಯಾ?"}
+{"prompt": "Can I see the menu?", "completion": "ಮೆನು ನೋಡ್ಬೋದಾ?"}
+{"prompt": "What do you recommend?", "completion": "ಇಲ್ಲಿ ಏನು ಚೆನ್ನಾಗಿರುತ್ತೆ?"}
+{"prompt": "Is this vegetarian?", "completion": "ಇದು ವೆಜ್ ಆ?"}
+{"prompt": "Does this have meat?", "completion": "ಇದರಲ್ಲಿ ನಾನ್ ವೆಜ್ ಇದಿಯಾ?"}
+{"prompt": "Can you bring some water?", "completion": "ನೀರು ತರ್ತಿರಾ?"}
+{"prompt": "Can I have the bill?", "completion": "ಬಿಲ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Is service charge included?", "completion": "ಸರ್ವಿಸ್ ಚಾರ್ಜ್ ಇನ್ಕ್ಲೂಡ್ ಆಗಿದ್ಯಾ?"}
+{"prompt": "Can you pack the rest for me?", "completion": "ಉಳಿದಿದ್ದು ಪಾರ್ಸೆಲ್ ಮಾಡ್ತಿರಾ?"}
+{"prompt": "Is it spicy?", "completion": "ಇದು ಖಾರ ಇರುತ್ತಾ?"}
+{"prompt": "I am allergic to peanuts.", "completion": "ನನಗೆ ಕಡಲೆಕಾಯಿ ಅಲರ್ಜಿ ಇದೆ."}
+{"prompt": "I don't eat onion and garlic.", "completion": "ನಾನು ಈರುಳ್ಳಿ ಬೆಳ್ಳುಳ್ಳಿ ತಿನ್ನಲ್ಲ."}
+{"prompt": "How long will the food take?", "completion": "ಊಟ ಬರೋಕೆ ಎಷ್ಟು ಹೊತ್ತು ಆಗುತ್ತೆ?"}
+{"prompt": "The food is too salty.", "completion": "ಊಟದಲ್ಲಿ ಉಪ್ಪು ಜಾಸ್ತಿ ಆಗಿದೆ."}
+{"prompt": "Can I try this on?", "completion": "ಇದನ್ನ ಟ್ರೈ ಮಾಡ್ಬೋದಾ?"}
+{"prompt": "Do you have a bigger size?", "completion": "ದೊಡ್ಡ ಸೈಜ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have a smaller size?", "completion": "ಚಿಕ್ಕ ಸೈಜ್ ಇದಿಯಾ?"}
+{"prompt": "Can I return this?", "completion": "ಇದನ್ನ ರಿಟರ್ನ್ ಮಾಡ್ಬೋದಾ?"}
+{"prompt": "Is there a warranty?", "completion": "ವಾರಂಟಿ ಇದಿಯಾ?"}
+{"prompt": "Do you take cards?", "completion": "ಕಾರ್ಡ್ ತೊಗೋತಿರಾ?"}
+{"prompt": "Can you give me a carry bag?", "completion": "ಕ್ಯಾರಿ ಬ್ಯಾಗ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Where is the trial room?", "completion": "ಟ್ರಯಲ್ ರೂಮ್ ಎಲ್ಲಿದೆ?"}
+{"prompt": "What time does the shop close?", "completion": "ಶಾಪ್ ಯಾವ ಟೈಮ್‌ಗೆ ಕ್ಲೋಸ್ ಆಗುತ್ತೆ?"}
+{"prompt": "Is the shop open on Sundays?", "completion": "ಭಾನುವಾರ ಶಾಪ್ ಓಪನ್ ಇರುತ್ತಾ?"}
+{"prompt": "I lost my phone.", "completion": "ನನ್ನ ಫೋನ್ ಕಳೆದು ಹೋಗಿದೆ."}
+{"prompt": "I lost my wallet.", "completion": "ನನ್ನ ಪರ್ಸ್ ಕಳೆದು ಹೋಗಿದೆ."}
+{"prompt": "Where is the police station?", "completion": "ಪೊಲೀಸ್ ಸ್ಟೇಷನ್ ಎಲ್ಲಿದೆ?"}
+{"prompt": "I need help.", "completion": "ನನಗೆ ಹೆಲ್ಪ್ ಬೇಕು."}
+{"prompt": "Can I use your phone?", "completion": "ನಿಮ್ಮ ಫೋನ್ ಒಂದ್ಸಲ ಯೂಸ್ ಮಾಡ್ಬೋದಾ?"}
+{"prompt": "Can you call someone for me?", "completion": "ನನಗೋಸ್ಕರ ಯಾರಿಗಾದ್ರೂ ಫೋನ್ ಮಾಡ್ತಿರಾ?"}
+{"prompt": "What is the Wi-Fi password?", "completion": "ವೈಫೈ ಪಾಸ್‌ವರ್ಡ್ ಏನು?"}
+{"prompt": "Where is the nearest toilet?", "completion": "ಹತ್ರ ಟಾಯ್ಲೆಟ್ ಎಲ್ಲಿದೆ?"}
+{"prompt": "Is this water safe to drink?", "completion": "ಈ ನೀರು ಕುಡಿಯೋಕೆ ಸೇಫಾ?"}
+{"prompt": "What is your name?", "completion": "ನಿಮ್ಮ ಹೆಸರೇನು?"}
+{"prompt": "I am new to Bengaluru.", "completion": "ನಾನು ಬೆಂಗಳೂರಿಗೆ ಹೊಸದಾಗಿ ಬಂದಿದಿನಿ."}
+{"prompt": "I don't know Kannada.", "completion": "ನನಗೆ ಕನ್ನಡ ಬರಲ್ಲ."}
+{"prompt": "Do you speak English?", "completion": "ನಿಮಗೆ ಇಂಗ್ಲೀಷ್ ಬರುತ್ತಾ?"}
+{"prompt": "Can you write it down for me?", "completion": "ಇದನ್ನ ಬರೆದು ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you show me on the map?", "completion": "ಮ್ಯಾಪ್‌ನಲ್ಲಿ ತೋರಿಸ್ತಿರಾ?"}
+{"prompt": "How do I get to this address?", "completion": "ಈ ಅಡ್ರೆಸ್‌ಗೆ ಹೇಗೆ ಹೋಗೋದು?"}
+{"prompt": "Where can I get a bike taxi?", "completion": "ಬೈಕ್ ಟ್ಯಾಕ್ಸಿ ಎಲ್ಲಿ ಸಿಗುತ್ತೆ?"}
+{"prompt": "Can I book a cab for tomorrow morning?", "completion": "ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಕ್ಯಾಬ್ ಬುಕ್ ಮಾಡ್ಬೋದಾ?"}
+{"prompt": "The driver is not picking up my call.", "completion": "ಡ್ರೈವರ್ ನನ್ನ ಕಾಲ್ ಪಿಕ್ ಮಾಡ್ತಿಲ್ಲ."}
+{"prompt": "Cancel the ride.", "completion": "ರೈಡ್ ಕ್ಯಾನ್ಸಲ್ ಮಾಡಿ."}
+{"prompt": "The driver is asking for extra money.", "completion": "ಡ್ರೈವರ್ ಎಕ್ಸ್ಟ್ರಾ ದುಡ್ಡು ಕೇಳ್ತಿದಾರೆ."}
+{"prompt": "I forgot my bag in the auto.", "completion": "ಆಟೋದಲ್ಲಿ ನನ್ನ ಬ್ಯಾಗ್ ಮರೆತು ಬಿಟ್ಟೆ."}
+{"prompt": "Is there a direct bus to the airport?", "completion": "ಏರ್‌ಪೋರ್ಟ್‌ಗೆ ಡೈರೆಕ್ಟ್ ಬಸ್ ಇದಿಯಾ?"}
+{"prompt": "Where do I change buses?", "completion": "ಬಸ್ ಎಲ್ಲಿ ಚೇಂಜ್ ಮಾಡ್ಬೇಕು?"}
+{"prompt": "Drive slowly.", "completion": "ನಿಧಾನವಾಗಿ ಓಡಿಸಿ."}
+{"prompt": "Turn right here.", "completion": "ಇಲ್ಲಿ ರೈಟ್ ತೊಗೋಳಿ."}
+{"prompt": "Turn left at the signal.", "completion": "ಸಿಗ್ನಲ್‌ನಲ್ಲಿ ಲೆಫ್ಟ್ ತೊಗೋಳಿ."}
+{"prompt": "Stop near the bus stop.", "completion": "ಬಸ್ ಸ್ಟಾಪ್ ಹತ್ರ ನಿಲ್ಲಿಸಿ."}
+{"prompt": "Wait here, I will come back.", "completion": "ಇಲ್ಲಿ ಕಾಯಿರಿ, ನಾನು ವಾಪಸ್ ಬರ್ತಿನಿ."}
+{"prompt": "The road is blocked.", "completion": "ರೋಡ್ ಬ್ಲಾಕ್ ಆಗಿದೆ."}
+{"prompt": "There is a lot of traffic.", "completion": "ತುಂಬಾ ಟ್ರಾಫಿಕ್ ಇದೆ."}
+{"prompt": "How much is the parking fee?", "completion": "ಪಾರ್ಕಿಂಗ್ ಚಾರ್ಜ್ ಎಷ್ಟು?"}
+{"prompt": "Where can I park my bike?", "completion": "ಬೈಕ್ ಎಲ್ಲಿ ಪಾರ್ಕ್ ಮಾಡ್ಬೋದು?"}
+{"prompt": "I need petrol.", "completion": "ನನಗೆ ಪೆಟ್ರೋಲ್ ಬೇಕು."}
+{"prompt": "My tyre is punctured.", "completion": "ನನ್ನ ಟೈರ್ ಪಂಚರ್ ಆಗಿದೆ."}
+{"prompt": "I want to open a bank account.", "completion": "ನಾನು ಬ್ಯಾಂಕ್ ಅಕೌಂಟ್ ಓಪನ್ ಮಾಡ್ಬೇಕು."}
+{"prompt": "Which documents do I need?", "completion": "ನನಗೆ ಯಾವ ಡಾಕ್ಯುಮೆಂಟ್ಸ್ ಬೇಕು?"}
+{"prompt": "Can I take a photocopy?", "completion": "ಜೆರಾಕ್ಸ್ ತೊಗೋಬೋದಾ?"}
+{"prompt": "Where can I get a photocopy?", "completion": "ಜೆರಾಕ್ಸ್ ಎಲ್ಲಿ ಸಿಗುತ್ತೆ?"}
+{"prompt": "I need a new SIM card.", "completion": "ನನಗೆ ಹೊಸ ಸಿಮ್ ಕಾರ್ಡ್ ಬೇಕು."}
+{"prompt": "Can you recharge my phone?", "completion": "ನನ್ನ ಫೋನ್ ರೀಚಾರ್ಜ್ ಮಾಡ್ತಿರಾ?"}
+{"prompt": "There is no network.", "completion": "ನೆಟ್‌ವರ್ಕ್ ಇಲ್ಲ."}
+{"prompt": "My phone battery is dead.", "completion": "ನನ್ನ ಫೋನ್ ಬ್ಯಾಟರಿ ಖಾಲಿ ಆಗಿದೆ."}
+{"prompt": "Can I charge my phone here?", "completion": "ಇಲ್ಲಿ ಫೋನ್ ಚಾರ್ಜ್ ಮಾಡ್ಬೋದಾ?"}
+{"prompt": "I did not receive the OTP.", "completion": "ನನಗೆ ಒಟಿಪಿ ಬಂದಿಲ್ಲ."}
+{"prompt": "Can you scan this QR code?", "completion": "ಈ ಕ್ಯೂಆರ್ ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡ್ತಿರಾ?"}
+{"prompt": "The payment failed.", "completion": "ಪೇಮೆಂಟ್ ಫೇಲ್ ಆಗಿದೆ."}
+{"prompt": "I have paid, but it is not showing.", "completion": "ನಾನು ಪೇ ಮಾಡಿದಿನಿ, ಆದ್ರೆ ತೋರಿಸ್ತಿಲ್ಲ."}
+{"prompt": "Do you have change for five hundred rupees?", "completion": "ಐನೂರು ರೂಪಾಯಿಗೆ ಚಿಲ್ಲರೆ ಇದಿಯಾ?"}
+{"prompt": "The ATM is out of cash.", "completion": "ಎಟಿಎಂನಲ್ಲಿ ದುಡ್ಡು ಇಲ್ಲ."}
+{"prompt": "Good morning.", "completion": "ಗುಡ್ ಮಾರ್ನಿಂಗ್."}
+{"prompt": "Good night.", "completion": "ಗುಡ್ ನೈಟ್."}
+{"prompt": "How are you?", "completion": "ಹೇಗಿದಿರಾ?"}
+{"prompt": "I am fine.", "completion": "ನಾನು ಚೆನ್ನಾಗಿದಿನಿ."}
+{"prompt": "Where are you from?", "completion": "ನೀವು ಎಲ್ಲಿಂದ ಬಂದಿದಿರಾ?"}
+{"prompt": "I am from Delhi.", "completion": "ನಾನು ದೆಹಲಿಯಿಂದ ಬಂದಿದಿನಿ."}
+{"prompt": "I work in an IT company.", "completion": "ನಾನು ಐಟಿ ಕಂಪನಿಲಿ ಕೆಲಸ ಮಾಡ್ತಿನಿ."}
+{"prompt": "I live nearby.", "completion": "ನಾನು ಇಲ್ಲೇ ಹತ್ರ ಇರ್ತಿನಿ."}
+{"prompt": "Sorry, I didn't understand.", "completion": "ಸಾರಿ, ನನಗೆ ಅರ್ಥ ಆಗಲಿಲ್ಲ."}
+{"prompt": "What does this mean?", "completion": "ಇದರ ಅರ್ಥ ಏನು?"}
+{"prompt": "How do you say this in Kannada?", "completion": "ಇದನ್ನ ಕನ್ನಡದಲ್ಲಿ ಹೇಗೆ ಹೇಳ್ತಾರೆ?"}
+{"prompt": "Can you teach me some Kannada?", "completion": "ನನಗೆ ಸ್ವಲ್ಪ ಕನ್ನಡ ಕಲಿಸ್ತಿರಾ?"}
+{"prompt": "It is very hot today.", "completion": "ಇವತ್ತು ತುಂಬಾ ಬಿಸಿಲು ಇದೆ."}
+{"prompt": "It is raining.", "completion": "ಮಳೆ ಬರ್ತಿದೆ."}
+{"prompt": "It is very cold today.", "completion": "ಇವತ್ತು ತುಂಬಾ ಚಳಿ ಇದೆ."}
+{"prompt": "Come in, have a seat.", "completion": "ಬನ್ನಿ, ಕೂತ್ಕೊಳಿ."}
+{"prompt": "Thank you so much for your help.", "completion": "ಹೆಲ್ಪ್ ಮಾಡಿದ್ದಕ್ಕೆ ತುಂಬಾ ಥ್ಯಾಂಕ್ಸ್."}
+{"prompt": "No problem.", "completion": "ಪರವಾಗಿಲ್ಲ."}
+{"prompt": "Wait a minute.", "completion": "ಒಂದು ನಿಮಿಷ."}
+{"prompt": "I will be there in five minutes.", "completion": "ನಾನು ಐದು ನಿಮಿಷದಲ್ಲಿ ಅಲ್ಲಿರ್ತಿನಿ."}
+{"prompt": "I am running late.", "completion": "ನಾನು ಲೇಟ್ ಆಗ್ತಿದಿನಿ."}
+{"prompt": "Where is the bathroom?", "completion": "ಬಾತ್‌ರೂಮ್ ಎಲ್ಲಿದೆ?"}
+{"prompt": "I want to admit my child to school.", "completion": "ನಾನು ನನ್ನ ಮಗುವನ್ನ ಸ್ಕೂಲ್‌ಗೆ ಸೇರಿಸ್ಬೇಕು."}
+{"prompt": "What is the school fee?", "completion": "ಸ್ಕೂಲ್ ಫೀಸ್ ಎಷ್ಟು?"}
+{"prompt": "When does the school start?", "completion": "ಸ್ಕೂಲ್ ಯಾವಾಗ ಶುರು ಆಗುತ್ತೆ?"}
+{"prompt": "Is there a bank nearby?", "completion": "ಹತ್ರ ಬ್ಯಾಂಕ್ ಇದಿಯಾ?"}
+{"prompt": "Is there an ATM nearby?", "completion": "ಹತ್ರ ಎಟಿಎಂ ಇದಿಯಾ?"}
+{"prompt": "Is there a hospital nearby?", "completion": "ಹತ್ರ ಹಾಸ್ಪಿಟಲ್ ಇದಿಯಾ?"}
+{"prompt": "Is there a clinic nearby?", "completion": "ಹತ್ರ ಕ್ಲಿನಿಕ್ ಇದಿಯಾ?"}
+{"prompt": "Is there a bakery nearby?", "completion": "ಹತ್ರ ಬೇಕರಿ ಇದಿಯಾ?"}
+{"prompt": "Is there a supermarket nearby?", "completion": "ಹತ್ರ ಸೂಪರ್ ಮಾರ್ಕೆಟ್ ಇದಿಯಾ?"}
+{"prompt": "Is there a petrol bunk nearby?", "completion": "ಹತ್ರ ಪೆಟ್ರೋಲ್ ಬಂಕ್ ಇದಿಯಾ?"}
+{"prompt": "Is there a public toilet nearby?", "completion": "ಹತ್ರ ಪಬ್ಲಿಕ್ ಟಾಯ್ಲೆಟ್ ಇದಿಯಾ?"}
+{"prompt": "Is there a park nearby?", "completion": "ಹತ್ರ ಪಾರ್ಕ್ ಇದಿಯಾ?"}
+{"prompt": "Is there a restaurant nearby?", "completion": "ಹತ್ರ ರೆಸ್ಟೋರೆಂಟ್ ಇದಿಯಾ?"}
+{"prompt": "Is there a tea shop nearby?", "completion": "ಹತ್ರ ಟೀ ಅಂಗಡಿ ಇದಿಯಾ?"}
+{"prompt": "Is there a salon nearby?", "completion": "ಹತ್ರ ಸಲೂನ್ ಇದಿಯಾ?"}
+{"prompt": "Is there a laundry nearby?", "completion": "ಹತ್ರ ಲಾಂಡ್ರಿ ಇದಿಯಾ?"}
+{"prompt": "Is there a grocery store nearby?", "completion": "ಹತ್ರ ಕಿರಾಣಿ ಅಂಗಡಿ ಇದಿಯಾ?"}
+{"prompt": "Where is the nearest bank?", "completion": "ಹತ್ರ ಇರೋ ಬ್ಯಾಂಕ್ ಎಲ್ಲಿದೆ?"}
+{"prompt": "Where is the nearest ATM?", "completion": "ಹತ್ರ ಇರೋ ಎಟಿಎಂ ಎಲ್ಲಿದೆ?"}
+{"prompt": "Where is the nearest hospital?", "completion": "ಹತ್ರ ಇರೋ ಹಾಸ್ಪಿಟಲ್ ಎಲ್ಲಿದೆ?"}
+{"prompt": "Where is the nearest clinic?", "completion": "ಹತ್ರ ಇರೋ ಕ್ಲಿನಿಕ್ ಎಲ್ಲಿದೆ?"}
+{"prompt": "Where is the nearest bakery?", "completion": "ಹತ್ರ ಇರೋ ಬೇಕರಿ ಎಲ್ಲಿದೆ?"}
+{"prompt": "Where is the nearest supermarket?", "completion": "ಹತ್ರ ಇರೋ ಸೂಪರ್ ಮಾರ್ಕೆಟ್ ಎಲ್ಲಿದೆ?"}
+{"prompt": "Where is the nearest petrol bunk?", "completion": "ಹತ್ರ ಇರೋ ಪೆಟ್ರೋಲ್ ಬಂಕ್ ಎಲ್ಲಿದೆ?"}
+{"prompt": "Where is the nearest public toilet?", "completion": "ಹತ್ರ ಇರೋ ಪಬ್ಲಿಕ್ ಟಾಯ್ಲೆಟ್ ಎಲ್ಲಿದೆ?"}
+{"prompt": "Where is the nearest park?", "completion": "ಹತ್ರ ಇರೋ ಪಾರ್ಕ್ ಎಲ್ಲಿದೆ?"}
+{"prompt": "Where is the nearest restaurant?", "completion": "ಹತ್ರ ಇರೋ ರೆಸ್ಟೋರೆಂಟ್ ಎಲ್ಲಿದೆ?"}
+{"prompt": "Where is the nearest tea shop?", "completion": "ಹತ್ರ ಇರೋ ಟೀ ಅಂಗಡಿ ಎಲ್ಲಿದೆ?"}
+{"prompt": "Where is the nearest salon?", "completion": "ಹತ್ರ ಇರೋ ಸಲೂನ್ ಎಲ್ಲಿದೆ?"}
+{"prompt": "Where is the nearest laundry?", "completion": "ಹತ್ರ ಇರೋ ಲಾಂಡ್ರಿ ಎಲ್ಲಿದೆ?"}
+{"prompt": "Where is the nearest grocery store?", "completion": "ಹತ್ರ ಇರೋ ಕಿರಾಣಿ ಅಂಗಡಿ ಎಲ್ಲಿದೆ?"}
+{"prompt": "How far is the bank?", "completion": "ಬ್ಯಾಂಕ್ ಎಷ್ಟು ದೂರ ಇದೆ?"}
+{"prompt": "How far is the ATM?", "completion": "ಎಟಿಎಂ ಎಷ್ಟು ದೂರ ಇದೆ?"}
+{"prompt": "How far is the hospital?", "completion": "ಹಾಸ್ಪಿಟಲ್ ಎಷ್ಟು ದೂರ ಇದೆ?"}
+{"prompt": "How far is the clinic?", "completion": "ಕ್ಲಿನಿಕ್ ಎಷ್ಟು ದೂರ ಇದೆ?"}
+{"prompt": "How far is the bakery?", "completion": "ಬೇಕರಿ ಎಷ್ಟು ದೂರ ಇದೆ?"}
+{"prompt": "How far is the supermarket?", "completion": "ಸೂಪರ್ ಮಾರ್ಕೆಟ್ ಎಷ್ಟು ದೂರ ಇದೆ?"}
+{"prompt": "How far is the petrol bunk?", "completion": "ಪೆಟ್ರೋಲ್ ಬಂಕ್ ಎಷ್ಟು ದೂರ ಇದೆ?"}
+{"prompt": "How far is the public toilet?", "completion": "ಪಬ್ಲಿಕ್ ಟಾಯ್ಲೆಟ್ ಎಷ್ಟು ದೂರ ಇದೆ?"}
+{"prompt": "How far is the park?", "completion": "ಪಾರ್ಕ್ ಎಷ್ಟು ದೂರ ಇದೆ?"}
+{"prompt": "How far is the restaurant?", "completion": "ರೆಸ್ಟೋರೆಂಟ್ ಎಷ್ಟು ದೂರ ಇದೆ?"}
+{"prompt": "How far is the tea shop?", "completion": "ಟೀ ಅಂಗಡಿ ಎಷ್ಟು ದೂರ ಇದೆ?"}
+{"prompt": "How far is the salon?", "completion": "ಸಲೂನ್ ಎಷ್ಟು ದೂರ ಇದೆ?"}
+{"prompt": "How far is the laundry?", "completion": "ಲಾಂಡ್ರಿ ಎಷ್ಟು ದೂರ ಇದೆ?"}
+{"prompt": "How far is the grocery store?", "completion": "ಕಿರಾಣಿ ಅಂಗಡಿ ಎಷ್ಟು ದೂರ ಇದೆ?"}
+{"prompt": "I have stomach pain.", "completion": "ನನಗೆ ಹೊಟ್ಟೆ ನೋವು ಇದೆ."}
+{"prompt": "I have eye pain.", "completion": "ನನಗೆ ಕಣ್ಣು ನೋವು ಇದೆ."}
+{"prompt": "I have ear pain.", "completion": "ನನಗೆ ಕಿವಿ ನೋವು ಇದೆ."}
+{"prompt": "I have chest pain.", "completion": "ನನಗೆ ಎದೆ ನೋವು ಇದೆ."}
+{"prompt": "I have leg pain.", "completion": "ನನಗೆ ಕಾಲು ನೋವು ಇದೆ."}
+{"prompt": "I have hand pain.", "completion": "ನನಗೆ ಕೈ ನೋವು ಇದೆ."}
+{"prompt": "I have neck pain.", "completion": "ನನಗೆ ಕುತ್ತಿಗೆ ನೋವು ಇದೆ."}
+{"prompt": "I have body pain.", "completion": "ನನಗೆ ಮೈ ಕೈ ನೋವು ಇದೆ."}
+{"prompt": "I have a cold.", "completion": "ನನಗೆ ಶೀತ ಇದೆ."}
+{"prompt": "I have weakness.", "completion": "ನನಗೆ ಸುಸ್ತು ಇದೆ."}
+{"prompt": "I have itching.", "completion": "ನನಗೆ ನವೆ ಇದೆ."}
+{"prompt": "I have swelling.", "completion": "ನನಗೆ ಊತ ಇದೆ."}
+{"prompt": "I have acidity.", "completion": "ನನಗೆ ಅಸಿಡಿಟಿ ಇದೆ."}
+{"prompt": "I have a cut.", "completion": "ನನಗೆ ಗಾಯ ಇದೆ."}
+{"prompt": "Do you have a bandage?", "completion": "ಬ್ಯಾಂಡೇಜ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have a band-aid?", "completion": "ಬ್ಯಾಂಡ್ ಏಡ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have cough syrup?", "completion": "ಕಫ್ ಸಿರಪ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have a painkiller?", "completion": "ಪೇನ್ ಕಿಲ್ಲರ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have a thermometer?", "completion": "ಥರ್ಮಾಮೀಟರ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have a mask?", "completion": "ಮಾಸ್ಕ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have hand sanitizer?", "completion": "ಹ್ಯಾಂಡ್ ಸ್ಯಾನಿಟೈಸರ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have ORS?", "completion": "ಓಆರ್‌ಎಸ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have cotton?", "completion": "ಹತ್ತಿ ಇದಿಯಾ?"}
+{"prompt": "Do you have antiseptic cream?", "completion": "ಆಂಟಿಸೆಪ್ಟಿಕ್ ಕ್ರೀಮ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have glucose?", "completion": "ಗ್ಲೂಕೋಸ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have eye drops?", "completion": "ಐ ಡ್ರಾಪ್ಸ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have vitamin tablets?", "completion": "ವಿಟಮಿನ್ ಟ್ಯಾಬ್ಲೆಟ್ಸ್ ಇದಿಯಾ?"}
+{"prompt": "How much for a bandage?", "completion": "ಬ್ಯಾಂಡೇಜ್ ಎಷ್ಟು?"}
+{"prompt": "How much for a band-aid?", "completion": "ಬ್ಯಾಂಡ್ ಏಡ್ ಎಷ್ಟು?"}
+{"prompt": "How much for cough syrup?", "completion": "ಕಫ್ ಸಿರಪ್ ಎಷ್ಟು?"}
+{"prompt": "How much for a painkiller?", "completion": "ಪೇನ್ ಕಿಲ್ಲರ್ ಎಷ್ಟು?"}
+{"prompt": "How much for a thermometer?", "completion": "ಥರ್ಮಾಮೀಟರ್ ಎಷ್ಟು?"}
+{"prompt": "How much for a mask?", "completion": "ಮಾಸ್ಕ್ ಎಷ್ಟು?"}
+{"prompt": "How much for hand sanitizer?", "completion": "ಹ್ಯಾಂಡ್ ಸ್ಯಾನಿಟೈಸರ್ ಎಷ್ಟು?"}
+{"prompt": "How much for ORS?", "completion": "ಓಆರ್‌ಎಸ್ ಎಷ್ಟು?"}
+{"prompt": "How much for cotton?", "completion": "ಹತ್ತಿ ಎಷ್ಟು?"}
+{"prompt": "How much for antiseptic cream?", "completion": "ಆಂಟಿಸೆಪ್ಟಿಕ್ ಕ್ರೀಮ್ ಎಷ್ಟು?"}
+{"prompt": "How much for glucose?", "completion": "ಗ್ಲೂಕೋಸ್ ಎಷ್ಟು?"}
+{"prompt": "How much for eye drops?", "completion": "ಐ ಡ್ರಾಪ್ಸ್ ಎಷ್ಟು?"}
+{"prompt": "How much for vitamin tablets?", "completion": "ವಿಟಮಿನ್ ಟ್ಯಾಬ್ಲೆಟ್ಸ್ ಎಷ್ಟು?"}
+{"prompt": "I need a bandage.", "completion": "ನನಗೆ ಬ್ಯಾಂಡೇಜ್ ಬೇಕು."}
+{"prompt": "I need a band-aid.", "completion": "ನನಗೆ ಬ್ಯಾಂಡ್ ಏಡ್ ಬೇಕು."}
+{"prompt": "I need cough syrup.", "completion": "ನನಗೆ ಕಫ್ ಸಿರಪ್ ಬೇಕು."}
+{"prompt": "I need a painkiller.", "completion": "ನನಗೆ ಪೇನ್ ಕಿಲ್ಲರ್ ಬೇಕು."}
+{"prompt": "I need a thermometer.", "completion": "ನನಗೆ ಥರ್ಮಾಮೀಟರ್ ಬೇಕು."}
+{"prompt": "I need a mask.", "completion": "ನನಗೆ ಮಾಸ್ಕ್ ಬೇಕು."}
+{"prompt": "I need hand sanitizer.", "completion": "ನನಗೆ ಹ್ಯಾಂಡ್ ಸ್ಯಾನಿಟೈಸರ್ ಬೇಕು."}
+{"prompt": "I need ORS.", "completion": "ನನಗೆ ಓಆರ್‌ಎಸ್ ಬೇಕು."}
+{"prompt": "I need cotton.", "completion": "ನನಗೆ ಹತ್ತಿ ಬೇಕು."}
+{"prompt": "I need antiseptic cream.", "completion": "ನನಗೆ ಆಂಟಿಸೆಪ್ಟಿಕ್ ಕ್ರೀಮ್ ಬೇಕು."}
+{"prompt": "I need glucose.", "completion": "ನನಗೆ ಗ್ಲೂಕೋಸ್ ಬೇಕು."}
+{"prompt": "I need eye drops.", "completion": "ನನಗೆ ಐ ಡ್ರಾಪ್ಸ್ ಬೇಕು."}
+{"prompt": "I need vitamin tablets.", "completion": "ನನಗೆ ವಿಟಮಿನ್ ಟ್ಯಾಬ್ಲೆಟ್ಸ್ ಬೇಕು."}
+{"prompt": "How much for a kilo of onions?", "completion": "ಒಂದು ಕೇಜಿ ಈರುಳ್ಳಿ ಎಷ್ಟು?"}
+{"prompt": "How much for a kilo of potatoes?", "completion": "ಒಂದು ಕೇಜಿ ಆಲೂಗಡ್ಡೆ ಎಷ್ಟು?"}
+{"prompt": "How much for a kilo of brinjals?", "completion": "ಒಂದು ಕೇಜಿ ಬದನೆಕಾಯಿ ಎಷ್ಟು?"}
+{"prompt": "How much for a kilo of cucumbers?", "completion": "ಒಂದು ಕೇಜಿ ಸೌತೆಕಾಯಿ ಎಷ್ಟು?"}
+{"prompt": "How much for a kilo of green chillies?", "completion": "ಒಂದು ಕೇಜಿ ಹಸಿಮೆಣಸಿನಕಾಯಿ ಎಷ್ಟು?"}
+{"prompt": "How much for a kilo of okra?", "completion": "ಒಂದು ಕೇಜಿ ಬೆಂಡೆಕಾಯಿ ಎಷ್ಟು?"}
+{"prompt": "How much for a kilo of apples?", "completion": "ಒಂದು ಕೇಜಿ ಆಪಲ್ ಎಷ್ಟು?"}
+{"prompt": "How much for a kilo of oranges?", "completion": "ಒಂದು ಕೇಜಿ ಆರೆಂಜ್ ಎಷ್ಟು?"}
+{"prompt": "How much for a kilo of pomegranates?", "completion": "ಒಂದು ಕೇಜಿ ದಾಳಿಂಬೆ ಎಷ್ಟು?"}
+{"prompt": "How much for a kilo of pineapples?", "completion": "ಒಂದು ಕೇಜಿ ಪೈನಾಪಲ್ ಎಷ್ಟು?"}
+{"prompt": "How much for a kilo of guavas?", "completion": "ಒಂದು ಕೇಜಿ ಸೀಬೆಹಣ್ಣು ಎಷ್ಟು?"}
+{"prompt": "How much for a kilo of lemons?", "completion": "ಒಂದು ಕೇಜಿ ನಿಂಬೆಹಣ್ಣು ಎಷ್ಟು?"}
+{"prompt": "Can you give me a kilo of onions?", "completion": "ಒಂದು ಕೇಜಿ ಈರುಳ್ಳಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me a kilo of potatoes?", "completion": "ಒಂದು ಕೇಜಿ ಆಲೂಗಡ್ಡೆ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me a kilo of brinjals?", "completion": "ಒಂದು ಕೇಜಿ ಬದನೆಕಾಯಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me a kilo of cucumbers?", "completion": "ಒಂದು ಕೇಜಿ ಸೌತೆಕಾಯಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me a kilo of green chillies?", "completion": "ಒಂದು ಕೇಜಿ ಹಸಿಮೆಣಸಿನಕಾಯಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me a kilo of okra?", "completion": "ಒಂದು ಕೇಜಿ ಬೆಂಡೆಕಾಯಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me a kilo of apples?", "completion": "ಒಂದು ಕೇಜಿ ಆಪಲ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me a kilo of oranges?", "completion": "ಒಂದು ಕೇಜಿ ಆರೆಂಜ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me a kilo of pomegranates?", "completion": "ಒಂದು ಕೇಜಿ ದಾಳಿಂಬೆ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me a kilo of pineapples?", "completion": "ಒಂದು ಕೇಜಿ ಪೈನಾಪಲ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me a kilo of guavas?", "completion": "ಒಂದು ಕೇಜಿ ಸೀಬೆಹಣ್ಣು ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me a kilo of lemons?", "completion": "ಒಂದು ಕೇಜಿ ನಿಂಬೆಹಣ್ಣು ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Are these onions fresh?", "completion": "ಈ ಈರುಳ್ಳಿ ಫ್ರೆಶ್ ಆಗಿದ್ಯಾ?"}
+{"prompt": "Are these potatoes fresh?", "completion": "ಈ ಆಲೂಗಡ್ಡೆ ಫ್ರೆಶ್ ಆಗಿದ್ಯಾ?"}
+{"prompt": "Are these brinjals fresh?", "completion": "ಈ ಬದನೆಕಾಯಿ ಫ್ರೆಶ್ ಆಗಿದ್ಯಾ?"}
+{"prompt": "Are these cucumbers fresh?", "completion": "ಈ ಸೌತೆಕಾಯಿ ಫ್ರೆಶ್ ಆಗಿದ್ಯಾ?"}
+{"prompt": "Are these green chillies fresh?", "completion": "ಈ ಹಸಿಮೆಣಸಿನಕಾಯಿ ಫ್ರೆಶ್ ಆಗಿದ್ಯಾ?"}
+{"prompt": "Are these okra fresh?", "completion": "ಈ ಬೆಂಡೆಕಾಯಿ ಫ್ರೆಶ್ ಆಗಿದ್ಯಾ?"}
+{"prompt": "Are these apples fresh?", "completion": "ಈ ಆಪಲ್ ಫ್ರೆಶ್ ಆಗಿದ್ಯಾ?"}
+{"prompt": "Are these oranges fresh?", "completion": "ಈ ಆರೆಂಜ್ ಫ್ರೆಶ್ ಆಗಿದ್ಯಾ?"}
+{"prompt": "Are these pomegranates fresh?", "completion": "ಈ ದಾಳಿಂಬೆ ಫ್ರೆಶ್ ಆಗಿದ್ಯಾ?"}
+{"prompt": "Are these pineapples fresh?", "completion": "ಈ ಪೈನಾಪಲ್ ಫ್ರೆಶ್ ಆಗಿದ್ಯಾ?"}
+{"prompt": "Are these guavas fresh?", "completion": "ಈ ಸೀಬೆಹಣ್ಣು ಫ್ರೆಶ್ ಆಗಿದ್ಯಾ?"}
+{"prompt": "Are these lemons fresh?", "completion": "ಈ ನಿಂಬೆಹಣ್ಣು ಫ್ರೆಶ್ ಆಗಿದ್ಯಾ?"}
+{"prompt": "How much for a kilo of chicken?", "completion": "ಒಂದು ಕೇಜಿ ಚಿಕನ್ ಎಷ್ಟು?"}
+{"prompt": "How much for a kilo of mutton?", "completion": "ಒಂದು ಕೇಜಿ ಮಟನ್ ಎಷ್ಟು?"}
+{"prompt": "How much for a kilo of fish?", "completion": "ಒಂದು ಕೇಜಿ ಮೀನು ಎಷ್ಟು?"}
+{"prompt": "I want to order dosa.", "completion": "ನಾನು ದೋಸೆ ಆರ್ಡರ್ ಮಾಡ್ಬೇಕು."}
+{"prompt": "I want to order masala dosa.", "completion": "ನಾನು ಮಸಾಲೆ ದೋಸೆ ಆರ್ಡರ್ ಮಾಡ್ಬೇಕು."}
+{"prompt": "I want to order idli.", "completion": "ನಾನು ಇಡ್ಲಿ ಆರ್ಡರ್ ಮಾಡ್ಬೇಕು."}
+{"prompt": "I want to order vada.", "completion": "ನಾನು ವಡೆ ಆರ್ಡರ್ ಮಾಡ್ಬೇಕು."}
+{"prompt": "I want to order pongal.", "completion": "ನಾನು ಪೊಂಗಲ್ ಆರ್ಡರ್ ಮಾಡ್ಬೇಕು."}
+{"prompt": "I want to order poori.", "completion": "ನಾನು ಪೂರಿ ಆರ್ಡರ್ ಮಾಡ್ಬೇಕು."}
+{"prompt": "I want to order chapati.", "completion": "ನಾನು ಚಪಾತಿ ಆರ್ಡರ್ ಮಾಡ್ಬೇಕು."}
+{"prompt": "I want to order fried rice.", "completion": "ನಾನು ಫ್ರೈಡ್ ರೈಸ್ ಆರ್ಡರ್ ಮಾಡ್ಬೇಕು."}
+{"prompt": "I want to order noodles.", "completion": "ನಾನು ನೂಡಲ್ಸ್ ಆರ್ಡರ್ ಮಾಡ್ಬೇಕು."}
+{"prompt": "I want to order pizza.", "completion": "ನಾನು ಪಿಜ್ಜಾ ಆರ್ಡರ್ ಮಾಡ್ಬೇಕು."}
+{"prompt": "I want to order burgers.", "completion": "ನಾನು ಬರ್ಗರ್ ಆರ್ಡರ್ ಮಾಡ್ಬೇಕು."}
+{"prompt": "I want to order a meal.", "completion": "ನಾನು ಊಟ ಆರ್ಡರ್ ಮಾಡ್ಬೇಕು."}
+{"prompt": "I want to order coffee.", "completion": "ನಾನು ಕಾಫಿ ಆರ್ಡರ್ ಮಾಡ್ಬೇಕು."}
+{"prompt": "I want to order tea.", "completion": "ನಾನು ಟೀ ಆರ್ಡರ್ ಮಾಡ್ಬೇಕು."}
+{"prompt": "I want to order chicken biryani.", "completion": "ನಾನು ಚಿಕನ್ ಬಿರಿಯಾನಿ ಆರ್ಡರ್ ಮಾಡ್ಬೇಕು."}
+{"prompt": "Do you have dosa?", "completion": "ದೋಸೆ ಇದಿಯಾ?"}
+{"prompt": "Do you have masala dosa?", "completion": "ಮಸಾಲೆ ದೋಸೆ ಇದಿಯಾ?"}
+{"prompt": "Do you have idli?", "completion": "ಇಡ್ಲಿ ಇದಿಯಾ?"}
+{"prompt": "Do you have vada?", "completion": "ವಡೆ ಇದಿಯಾ?"}
+{"prompt": "Do you have pongal?", "completion": "ಪೊಂಗಲ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have poori?", "completion": "ಪೂರಿ ಇದಿಯಾ?"}
+{"prompt": "Do you have chapati?", "completion": "ಚಪಾತಿ ಇದಿಯಾ?"}
+{"prompt": "Do you have fried rice?", "completion": "ಫ್ರೈಡ್ ರೈಸ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have noodles?", "completion": "ನೂಡಲ್ಸ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have pizza?", "completion": "ಪಿಜ್ಜಾ ಇದಿಯಾ?"}
+{"prompt": "Do you have burgers?", "completion": "ಬರ್ಗರ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have a meal?", "completion": "ಊಟ ಇದಿಯಾ?"}
+{"prompt": "Do you have coffee?", "completion": "ಕಾಫಿ ಇದಿಯಾ?"}
+{"prompt": "Do you have tea?", "completion": "ಟೀ ಇದಿಯಾ?"}
+{"prompt": "Do you have chicken biryani?", "completion": "ಚಿಕನ್ ಬಿರಿಯಾನಿ ಇದಿಯಾ?"}
+{"prompt": "I would like dosa.", "completion": "ನನಗೆ ದೋಸೆ ಬೇಕು."}
+{"prompt": "I would like masala dosa.", "completion": "ನನಗೆ ಮಸಾಲೆ ದೋಸೆ ಬೇಕು."}
+{"prompt": "I would like idli.", "completion": "ನನಗೆ ಇಡ್ಲಿ ಬೇಕು."}
+{"prompt": "I would like vada.", "completion": "ನನಗೆ ವಡೆ ಬೇಕು."}
+{"prompt": "I would like pongal.", "completion": "ನನಗೆ ಪೊಂಗಲ್ ಬೇಕು."}
+{"prompt": "I would like poori.", "completion": "ನನಗೆ ಪೂರಿ ಬೇಕು."}
+{"prompt": "I would like chapati.", "completion": "ನನಗೆ ಚಪಾತಿ ಬೇಕು."}
+{"prompt": "I would like fried rice.", "completion": "ನನಗೆ ಫ್ರೈಡ್ ರೈಸ್ ಬೇಕು."}
+{"prompt": "I would like noodles.", "completion": "ನನಗೆ ನೂಡಲ್ಸ್ ಬೇಕು."}
+{"prompt": "I would like pizza.", "completion": "ನನಗೆ ಪಿಜ್ಜಾ ಬೇಕು."}
+{"prompt": "I would like burgers.", "completion": "ನನಗೆ ಬರ್ಗರ್ ಬೇಕು."}
+{"prompt": "I would like a meal.", "completion": "ನನಗೆ ಊಟ ಬೇಕು."}
+{"prompt": "I would like coffee.", "completion": "ನನಗೆ ಕಾಫಿ ಬೇಕು."}
+{"prompt": "I would like tea.", "completion": "ನನಗೆ ಟೀ ಬೇಕು."}
+{"prompt": "I would like chicken biryani.", "completion": "ನನಗೆ ಚಿಕನ್ ಬಿರಿಯಾನಿ ಬೇಕು."}
+{"prompt": "Which bus goes to Koramangala?", "completion": "ಕೋರಮಂಗಳಕ್ಕೆ ಯಾವ ಬಸ್ ಹೋಗುತ್ತೆ?"}
+{"prompt": "Which bus goes to Jayanagar?", "completion": "ಜಯನಗರಕ್ಕೆ ಯಾವ ಬಸ್ ಹೋಗುತ್ತೆ?"}
+{"prompt": "Which bus goes to Electronic City?", "completion": "ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಸಿಟಿಗೆ ಯಾವ ಬಸ್ ಹೋಗುತ್ತೆ?"}
+{"prompt": "Which bus goes to Hebbal?", "completion": "ಹೆಬ್ಬಾಳಕ್ಕೆ ಯಾವ ಬಸ್ ಹೋಗುತ್ತೆ?"}
+{"prompt": "Which bus goes to Majestic?", "completion": "ಮೆಜೆಸ್ಟಿಕ್‌ಗೆ ಯಾವ ಬಸ್ ಹೋಗುತ್ತೆ?"}
+{"prompt": "Which bus goes to Yelahanka?", "completion": "ಯಲಹಂಕಕ್ಕೆ ಯಾವ ಬಸ್ ಹೋಗುತ್ತೆ?"}
+{"prompt": "Which bus goes to Malleshwaram?", "completion": "ಮಲ್ಲೇಶ್ವರಕ್ಕೆ ಯಾವ ಬಸ್ ಹೋಗುತ್ತೆ?"}
+{"prompt": "Which bus goes to BTM Layout?", "completion": "ಬಿಟಿಎಂ ಲೇಔಟ್‌ಗೆ ಯಾವ ಬಸ್ ಹೋಗುತ್ತೆ?"}
+{"prompt": "Which bus goes to HSR Layout?", "completion": "ಎಚ್‌ಎಸ್‌ಆರ್ ಲೇಔಟ್‌ಗೆ ಯಾವ ಬಸ್ ಹೋಗುತ್ತೆ?"}
+{"prompt": "Which bus goes to Banashankari?", "completion": "ಬನಶಂಕರಿಗೆ ಯಾವ ಬಸ್ ಹೋಗುತ್ತೆ?"}
+{"prompt": "Which bus goes to Bellandur?", "completion": "ಬೆಳ್ಳಂದೂರಿಗೆ ಯಾವ ಬಸ್ ಹೋಗುತ್ತೆ?"}
+{"prompt": "Which bus goes to Kengeri?", "completion": "ಕೆಂಗೇರಿಗೆ ಯಾವ ಬಸ್ ಹೋಗುತ್ತೆ?"}
+{"prompt": "Which bus goes to KR Puram?", "completion": "ಕೆಆರ್ ಪುರಕ್ಕೆ ಯಾವ ಬಸ್ ಹೋಗುತ್ತೆ?"}
+{"prompt": "Which bus goes to Rajajinagar?", "completion": "ರಾಜಾಜಿನಗರಕ್ಕೆ ಯಾವ ಬಸ್ ಹೋಗುತ್ತೆ?"}
+{"prompt": "Which bus goes to Basavanagudi?", "completion": "ಬಸವನಗುಡಿಗೆ ಯಾವ ಬಸ್ ಹೋಗುತ್ತೆ?"}
+{"prompt": "How much to Koramangala from here?", "completion": "ಇಲ್ಲಿಂದ ಕೋರಮಂಗಳಕ್ಕೆ ಎಷ್ಟು?"}
+{"prompt": "How much to Jayanagar from here?", "completion": "ಇಲ್ಲಿಂದ ಜಯನಗರಕ್ಕೆ ಎಷ್ಟು?"}
+{"prompt": "How much to Electronic City from here?", "completion": "ಇಲ್ಲಿಂದ ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಸಿಟಿಗೆ ಎಷ್ಟು?"}
+{"prompt": "How much to Hebbal from here?", "completion": "ಇಲ್ಲಿಂದ ಹೆಬ್ಬಾಳಕ್ಕೆ ಎಷ್ಟು?"}
+{"prompt": "How much to Majestic from here?", "completion": "ಇಲ್ಲಿಂದ ಮೆಜೆಸ್ಟಿಕ್‌ಗೆ ಎಷ್ಟು?"}
+{"prompt": "How much to Yelahanka from here?", "completion": "ಇಲ್ಲಿಂದ ಯಲಹಂಕಕ್ಕೆ ಎಷ್ಟು?"}
+{"prompt": "How much to Malleshwaram from here?", "completion": "ಇಲ್ಲಿಂದ ಮಲ್ಲೇಶ್ವರಕ್ಕೆ ಎಷ್ಟು?"}
+{"prompt": "How much to BTM Layout from here?", "completion": "ಇಲ್ಲಿಂದ ಬಿಟಿಎಂ ಲೇಔಟ್‌ಗೆ ಎಷ್ಟು?"}
+{"prompt": "How much to HSR Layout from here?", "completion": "ಇಲ್ಲಿಂದ ಎಚ್‌ಎಸ್‌ಆರ್ ಲೇಔಟ್‌ಗೆ ಎಷ್ಟು?"}
+{"prompt": "How much to Banashankari from here?", "completion": "ಇಲ್ಲಿಂದ ಬನಶಂಕರಿಗೆ ಎಷ್ಟು?"}
+{"prompt": "How much to Bellandur from here?", "completion": "ಇಲ್ಲಿಂದ ಬೆಳ್ಳಂದೂರಿಗೆ ಎಷ್ಟು?"}
+{"prompt": "How much to Kengeri from here?", "completion": "ಇಲ್ಲಿಂದ ಕೆಂಗೇರಿಗೆ ಎಷ್ಟು?"}
+{"prompt": "How much to KR Puram from here?", "completion": "ಇಲ್ಲಿಂದ ಕೆಆರ್ ಪುರಕ್ಕೆ ಎಷ್ಟು?"}
+{"prompt": "How much to Rajajinagar from here?", "completion": "ಇಲ್ಲಿಂದ ರಾಜಾಜಿನಗರಕ್ಕೆ ಎಷ್ಟು?"}
+{"prompt": "How much to Basavanagudi from here?", "completion": "ಇಲ್ಲಿಂದ ಬಸವನಗುಡಿಗೆ ಎಷ್ಟು?"}
+{"prompt": "Can you go to Koramangala?", "completion": "ಕೋರಮಂಗಳಕ್ಕೆ ಬರ್ತಿರಾ?"}
+{"prompt": "Can you go to Jayanagar?", "completion": "ಜಯನಗರಕ್ಕೆ ಬರ್ತಿರಾ?"}
+{"prompt": "Can you go to Electronic City?", "completion": "ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಸಿಟಿಗೆ ಬರ್ತಿರಾ?"}
+{"prompt": "Can you go to Hebbal?", "completion": "ಹೆಬ್ಬಾಳಕ್ಕೆ ಬರ್ತಿರಾ?"}
+{"prompt": "Can you go to Majestic?", "completion": "ಮೆಜೆಸ್ಟಿಕ್‌ಗೆ ಬರ್ತಿರಾ?"}
+{"prompt": "Can you go to Yelahanka?", "completion": "ಯಲಹಂಕಕ್ಕೆ ಬರ್ತಿರಾ?"}
+{"prompt": "Can you go to Malleshwaram?", "completion": "ಮಲ್ಲೇಶ್ವರಕ್ಕೆ ಬರ್ತಿರಾ?"}
+{"prompt": "Can you go to BTM Layout?", "completion": "ಬಿಟಿಎಂ ಲೇಔಟ್‌ಗೆ ಬರ್ತಿರಾ?"}
+{"prompt": "Can you go to HSR Layout?", "completion": "ಎಚ್‌ಎಸ್‌ಆರ್ ಲೇಔಟ್‌ಗೆ ಬರ್ತಿರಾ?"}
+{"prompt": "Can you go to Banashankari?", "completion": "ಬನಶಂಕರಿಗೆ ಬರ್ತಿರಾ?"}
+{"prompt": "Can you go to Bellandur?", "completion": "ಬೆಳ್ಳಂದೂರಿಗೆ ಬರ್ತಿರಾ?"}
+{"prompt": "Can you go to Kengeri?", "completion": "ಕೆಂಗೇರಿಗೆ ಬರ್ತಿರಾ?"}
+{"prompt": "Can you go to KR Puram?", "completion": "ಕೆಆರ್ ಪುರಕ್ಕೆ ಬರ್ತಿರಾ?"}
+{"prompt": "Can you go to Rajajinagar?", "completion": "ರಾಜಾಜಿನಗರಕ್ಕೆ ಬರ್ತಿರಾ?"}
+{"prompt": "Can you go to Basavanagudi?", "completion": "ಬಸವನಗುಡಿಗೆ ಬರ್ತಿರಾ?"}
+{"prompt": "Do you have a bucket?", "completion": "ಬಕೆಟ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have a mug?", "completion": "ಮಗ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have a broom?", "completion": "ಪರ್ಕೆ ಇದಿಯಾ?"}
+{"prompt": "Do you have a mop?", "completion": "ಮಾಪ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have a light bulb?", "completion": "ಬಲ್ಬ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have an extension board?", "completion": "ಎಕ್ಸ್ಟೆನ್ಷನ್ ಬೋರ್ಡ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have a phone charger?", "completion": "ಫೋನ್ ಚಾರ್ಜರ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have a power bank?", "completion": "ಪವರ್ ಬ್ಯಾಂಕ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have a pillow?", "completion": "ದಿಂಬು ಇದಿಯಾ?"}
+{"prompt": "Do you have a bedsheet?", "completion": "ಬೆಡ್‌ಶೀಟ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have a blanket?", "completion": "ಬ್ಲ್ಯಾಂಕೆಟ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have a towel?", "completion": "ಟವೆಲ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have soap?", "completion": "ಸೋಪ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have shampoo?", "completion": "ಶಾಂಪೂ ಇದಿಯಾ?"}
+{"prompt": "Do you have toothpaste?", "completion": "ಟೂತ್‌ಪೇಸ್ಟ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have detergent?", "completion": "ಡಿಟರ್ಜೆಂಟ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have tissue paper?", "completion": "ಟಿಶ್ಯೂ ಪೇಪರ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have candles?", "completion": "ಕ್ಯಾಂಡಲ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have a lighter?", "completion": "ಲೈಟರ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have a lock?", "completion": "ಬೀಗ ಇದಿಯಾ?"}
+{"prompt": "Do you have an umbrella?", "completion": "ಛತ್ರಿ ಇದಿಯಾ?"}
+{"prompt": "How much for a bucket?", "completion": "ಬಕೆಟ್ ಎಷ್ಟು?"}
+{"prompt": "How much for a mug?", "completion": "ಮಗ್ ಎಷ್ಟು?"}
+{"prompt": "How much for a broom?", "completion": "ಪರ್ಕೆ ಎಷ್ಟು?"}
+{"prompt": "How much for a mop?", "completion": "ಮಾಪ್ ಎಷ್ಟು?"}
+{"prompt": "How much for a light bulb?", "completion": "ಬಲ್ಬ್ ಎಷ್ಟು?"}
+{"prompt": "How much for an extension board?", "completion": "ಎಕ್ಸ್ಟೆನ್ಷನ್ ಬೋರ್ಡ್ ಎಷ್ಟು?"}
+{"prompt": "How much for a phone charger?", "completion": "ಫೋನ್ ಚಾರ್ಜರ್ ಎಷ್ಟು?"}
+{"prompt": "How much for a power bank?", "completion": "ಪವರ್ ಬ್ಯಾಂಕ್ ಎಷ್ಟು?"}
+{"prompt": "How much for a pillow?", "completion": "ದಿಂಬು ಎಷ್ಟು?"}
+{"prompt": "How much for a bedsheet?", "completion": "ಬೆಡ್‌ಶೀಟ್ ಎಷ್ಟು?"}
+{"prompt": "How much for a blanket?", "completion": "ಬ್ಲ್ಯಾಂಕೆಟ್ ಎಷ್ಟು?"}
+{"prompt": "How much for a towel?", "completion": "ಟವೆಲ್ ಎಷ್ಟು?"}
+{"prompt": "How much for soap?", "completion": "ಸೋಪ್ ಎಷ್ಟು?"}
+{"prompt": "How much for shampoo?", "completion": "ಶಾಂಪೂ ಎಷ್ಟು?"}
+{"prompt": "How much for toothpaste?", "completion": "ಟೂತ್‌ಪೇಸ್ಟ್ ಎಷ್ಟು?"}
+{"prompt": "How much for detergent?", "completion": "ಡಿಟರ್ಜೆಂಟ್ ಎಷ್ಟು?"}
+{"prompt": "How much for tissue paper?", "completion": "ಟಿಶ್ಯೂ ಪೇಪರ್ ಎಷ್ಟು?"}
+{"prompt": "How much for candles?", "completion": "ಕ್ಯಾಂಡಲ್ ಎಷ್ಟು?"}
+{"prompt": "How much for a lighter?", "completion": "ಲೈಟರ್ ಎಷ್ಟು?"}
+{"prompt": "How much for a lock?", "completion": "ಬೀಗ ಎಷ್ಟು?"}
+{"prompt": "How much for an umbrella?", "completion": "ಛತ್ರಿ ಎಷ್ಟು?"}
+{"prompt": "I need a bucket.", "completion": "ನನಗೆ ಬಕೆಟ್ ಬೇಕು."}
+{"prompt": "I need a mug.", "completion": "ನನಗೆ ಮಗ್ ಬೇಕು."}
+{"prompt": "I need a broom.", "completion": "ನನಗೆ ಪರ್ಕೆ ಬೇಕು."}
+{"prompt": "I need a mop.", "completion": "ನನಗೆ ಮಾಪ್ ಬೇಕು."}
+{"prompt": "I need a light bulb.", "completion": "ನನಗೆ ಬಲ್ಬ್ ಬೇಕು."}
+{"prompt": "I need an extension board.", "completion": "ನನಗೆ ಎಕ್ಸ್ಟೆನ್ಷನ್ ಬೋರ್ಡ್ ಬೇಕು."}
+{"prompt": "I need a phone charger.", "completion": "ನನಗೆ ಫೋನ್ ಚಾರ್ಜರ್ ಬೇಕು."}
+{"prompt": "I need a power bank.", "completion": "ನನಗೆ ಪವರ್ ಬ್ಯಾಂಕ್ ಬೇಕು."}
+{"prompt": "I need a pillow.", "completion": "ನನಗೆ ದಿಂಬು ಬೇಕು."}
+{"prompt": "I need a bedsheet.", "completion": "ನನಗೆ ಬೆಡ್‌ಶೀಟ್ ಬೇಕು."}
+{"prompt": "I need a blanket.", "completion": "ನನಗೆ ಬ್ಲ್ಯಾಂಕೆಟ್ ಬೇಕು."}
+{"prompt": "I need a towel.", "completion": "ನನಗೆ ಟವೆಲ್ ಬೇಕು."}
+{"prompt": "I need soap.", "completion": "ನನಗೆ ಸೋಪ್ ಬೇಕು."}
+{"prompt": "I need shampoo.", "completion": "ನನಗೆ ಶಾಂಪೂ ಬೇಕು."}
+{"prompt": "I need toothpaste.", "completion": "ನನಗೆ ಟೂತ್‌ಪೇಸ್ಟ್ ಬೇಕು."}
+{"prompt": "I need detergent.", "completion": "ನನಗೆ ಡಿಟರ್ಜೆಂಟ್ ಬೇಕು."}
+{"prompt": "I need tissue paper.", "completion": "ನನಗೆ ಟಿಶ್ಯೂ ಪೇಪರ್ ಬೇಕು."}
+{"prompt": "I need candles.", "completion": "ನನಗೆ ಕ್ಯಾಂಡಲ್ ಬೇಕು."}
+{"prompt": "I need a lighter.", "completion": "ನನಗೆ ಲೈಟರ್ ಬೇಕು."}
+{"prompt": "I need a lock.", "completion": "ನನಗೆ ಬೀಗ ಬೇಕು."}
+{"prompt": "I need an umbrella.", "completion": "ನನಗೆ ಛತ್ರಿ ಬೇಕು."}
+{"prompt": "Do you have a coconut?", "completion": "ತೆಂಗಿನಕಾಯಿ ಇದಿಯಾ?"}
+{"prompt": "Do you have jaggery?", "completion": "ಬೆಲ್ಲ ಇದಿಯಾ?"}
+{"prompt": "Do you have tamarind?", "completion": "ಹುಣಸೆಹಣ್ಣು ಇದಿಯಾ?"}
+{"prompt": "Do you have mustard seeds?", "completion": "ಸಾಸಿವೆ ಇದಿಯಾ?"}
+{"prompt": "Do you have bread?", "completion": "ಬ್ರೆಡ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have ghee?", "completion": "ತುಪ್ಪ ಇದಿಯಾ?"}
+{"prompt": "Do you have wheat flour?", "completion": "ಗೋಧಿ ಹಿಟ್ಟು ಇದಿಯಾ?"}
+{"prompt": "Do you have ragi flour?", "completion": "ರಾಗಿ ಹಿಟ್ಟು ಇದಿಯಾ?"}
+{"prompt": "Do you have toor dal?", "completion": "ತೊಗರಿ ಬೇಳೆ ಇದಿಯಾ?"}
+{"prompt": "Do you have tea powder?", "completion": "ಟೀ ಪುಡಿ ಇದಿಯಾ?"}
+{"prompt": "Do you have rice flour?", "completion": "ಅಕ್ಕಿ ಹಿಟ್ಟು ಇದಿಯಾ?"}
+{"prompt": "Do you have dosa batter?", "completion": "ದೋಸೆ ಹಿಟ್ಟು ಇದಿಯಾ?"}
+{"prompt": "Do you have a dozen eggs?", "completion": "ಒಂದು ಡಜನ್ ಮೊಟ್ಟೆ ಇದಿಯಾ?"}
+{"prompt": "Do you have a water bottle?", "completion": "ವಾಟರ್ ಬಾಟಲ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have cold drinks?", "completion": "ಕೂಲ್ ಡ್ರಿಂಕ್ಸ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have ice cream?", "completion": "ಐಸ್ ಕ್ರೀಮ್ ಇದಿಯಾ?"}
+{"prompt": "Do you have chips?", "completion": "ಚಿಪ್ಸ್ ಇದಿಯಾ?"}
+{"prompt": "How much for a coconut?", "completion": "ತೆಂಗಿನಕಾಯಿ ಎಷ್ಟು?"}
+{"prompt": "How much for jaggery?", "completion": "ಬೆಲ್ಲ ಎಷ್ಟು?"}
+{"prompt": "How much for tamarind?", "completion": "ಹುಣಸೆಹಣ್ಣು ಎಷ್ಟು?"}
+{"prompt": "How much for mustard seeds?", "completion": "ಸಾಸಿವೆ ಎಷ್ಟು?"}
+{"prompt": "How much for bread?", "completion": "ಬ್ರೆಡ್ ಎಷ್ಟು?"}
+{"prompt": "How much for ghee?", "completion": "ತುಪ್ಪ ಎಷ್ಟು?"}
+{"prompt": "How much for wheat flour?", "completion": "ಗೋಧಿ ಹಿಟ್ಟು ಎಷ್ಟು?"}
+{"prompt": "How much for ragi flour?", "completion": "ರಾಗಿ ಹಿಟ್ಟು ಎಷ್ಟು?"}
+{"prompt": "How much for toor dal?", "completion": "ತೊಗರಿ ಬೇಳೆ ಎಷ್ಟು?"}
+{"prompt": "How much for tea powder?", "completion": "ಟೀ ಪುಡಿ ಎಷ್ಟು?"}
+{"prompt": "How much for rice flour?", "completion": "ಅಕ್ಕಿ ಹಿಟ್ಟು ಎಷ್ಟು?"}
+{"prompt": "How much for dosa batter?", "completion": "ದೋಸೆ ಹಿಟ್ಟು ಎಷ್ಟು?"}
+{"prompt": "How much for a dozen eggs?", "completion": "ಒಂದು ಡಜನ್ ಮೊಟ್ಟೆ ಎಷ್ಟು?"}
+{"prompt": "How much for a water bottle?", "completion": "ವಾಟರ್ ಬಾಟಲ್ ಎಷ್ಟು?"}
+{"prompt": "How much for cold drinks?", "completion": "ಕೂಲ್ ಡ್ರಿಂಕ್ಸ್ ಎಷ್ಟು?"}
+{"prompt": "How much for ice cream?", "completion": "ಐಸ್ ಕ್ರೀಮ್ ಎಷ್ಟು?"}
+{"prompt": "How much for chips?", "completion": "ಚಿಪ್ಸ್ ಎಷ್ಟು?"}
+{"prompt": "Can you give me a coconut?", "completion": "ತೆಂಗಿನಕಾಯಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me jaggery?", "completion": "ಬೆಲ್ಲ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me tamarind?", "completion": "ಹುಣಸೆಹಣ್ಣು ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me mustard seeds?", "completion": "ಸಾಸಿವೆ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me bread?", "completion": "ಬ್ರೆಡ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me ghee?", "completion": "ತುಪ್ಪ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me wheat flour?", "completion": "ಗೋಧಿ ಹಿಟ್ಟು ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me ragi flour?", "completion": "ರಾಗಿ ಹಿಟ್ಟು ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me toor dal?", "completion": "ತೊಗರಿ ಬೇಳೆ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me tea powder?", "completion": "ಟೀ ಪುಡಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me rice flour?", "completion": "ಅಕ್ಕಿ ಹಿಟ್ಟು ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me dosa batter?", "completion": "ದೋಸೆ ಹಿಟ್ಟು ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me a dozen eggs?", "completion": "ಒಂದು ಡಜನ್ ಮೊಟ್ಟೆ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me a water bottle?", "completion": "ವಾಟರ್ ಬಾಟಲ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me cold drinks?", "completion": "ಕೂಲ್ ಡ್ರಿಂಕ್ಸ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me ice cream?", "completion": "ಐಸ್ ಕ್ರೀಮ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me chips?", "completion": "ಚಿಪ್ಸ್ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you send a carpenter?", "completion": "ಕಾರ್ಪೆಂಟರ್ ಕಳಿಸ್ತಿರಾ?"}
+{"prompt": "Can you send a painter?", "completion": "ಪೇಂಟರ್ ಕಳಿಸ್ತಿರಾ?"}
+{"prompt": "Can you send a mechanic?", "completion": "ಮೆಕ್ಯಾನಿಕ್ ಕಳಿಸ್ತಿರಾ?"}
+{"prompt": "Can you send a driver?", "completion": "ಡ್ರೈವರ್ ಕಳಿಸ್ತಿರಾ?"}
+{"prompt": "Can you send a cook?", "completion": "ಅಡುಗೆಯವರು ಕಳಿಸ್ತಿರಾ?"}
+{"prompt": "Can you send a maid?", "completion": "ಕೆಲಸದವರು ಕಳಿಸ್ತಿರಾ?"}
+{"prompt": "Can you send a tailor?", "completion": "ಟೈಲರ್ ಕಳಿಸ್ತಿರಾ?"}
+{"prompt": "Can you send an AC technician?", "completion": "ಎಸಿ ಮೆಕ್ಯಾನಿಕ್ ಕಳಿಸ್ತಿರಾ?"}
+{"prompt": "I need a carpenter.", "completion": "ನನಗೆ ಕಾರ್ಪೆಂಟರ್ ಬೇಕು."}
+{"prompt": "I need a painter.", "completion": "ನನಗೆ ಪೇಂಟರ್ ಬೇಕು."}
+{"prompt": "I need a mechanic.", "completion": "ನನಗೆ ಮೆಕ್ಯಾನಿಕ್ ಬೇಕು."}
+{"prompt": "I need a driver.", "completion": "ನನಗೆ ಡ್ರೈವರ್ ಬೇಕು."}
+{"prompt": "I need a cook.", "completion": "ನನಗೆ ಅಡುಗೆಯವರು ಬೇಕು."}
+{"prompt": "I need a maid.", "completion": "ನನಗೆ ಕೆಲಸದವರು ಬೇಕು."}
+{"prompt": "I need a tailor.", "completion": "ನನಗೆ ಟೈಲರ್ ಬೇಕು."}
+{"prompt": "I need an AC technician.", "completion": "ನನಗೆ ಎಸಿ ಮೆಕ್ಯಾನಿಕ್ ಬೇಕು."}
+{"prompt": "I need a lawyer.", "completion": "ನನಗೆ ಲಾಯರ್ ಬೇಕು."}
+{"prompt": "Do you know a good carpenter?", "completion": "ಒಳ್ಳೆ ಕಾರ್ಪೆಂಟರ್ ಯಾರಾದ್ರೂ ಗೊತ್ತಿದ್ರೆ ಹೇಳ್ತಿರಾ?"}
+{"prompt": "Do you know a good painter?", "completion": "ಒಳ್ಳೆ ಪೇಂಟರ್ ಯಾರಾದ್ರೂ ಗೊತ್ತಿದ್ರೆ ಹೇಳ್ತಿರಾ?"}
+{"prompt": "Do you know a good mechanic?", "completion": "ಒಳ್ಳೆ ಮೆಕ್ಯಾನಿಕ್ ಯಾರಾದ್ರೂ ಗೊತ್ತಿದ್ರೆ ಹೇಳ್ತಿರಾ?"}
+{"prompt": "Do you know a good driver?", "completion": "ಒಳ್ಳೆ ಡ್ರೈವರ್ ಯಾರಾದ್ರೂ ಗೊತ್ತಿದ್ರೆ ಹೇಳ್ತಿರಾ?"}
+{"prompt": "Do you know a good cook?", "completion": "ಒಳ್ಳೆ ಅಡುಗೆಯವರು ಯಾರಾದ್ರೂ ಗೊತ್ತಿದ್ರೆ ಹೇಳ್ತಿರಾ?"}
+{"prompt": "Do you know a good maid?", "completion": "ಒಳ್ಳೆ ಕೆಲಸದವರು ಯಾರಾದ್ರೂ ಗೊತ್ತಿದ್ರೆ ಹೇಳ್ತಿರಾ?"}
+{"prompt": "Do you know a good tailor?", "completion": "ಒಳ್ಳೆ ಟೈಲರ್ ಯಾರಾದ್ರೂ ಗೊತ್ತಿದ್ರೆ ಹೇಳ್ತಿರಾ?"}
+{"prompt": "Do you know a good AC technician?", "completion": "ಒಳ್ಳೆ ಎಸಿ ಮೆಕ್ಯಾನಿಕ್ ಯಾರಾದ್ರೂ ಗೊತ್ತಿದ್ರೆ ಹೇಳ್ತಿರಾ?"}
+{"prompt": "Do you know a good lawyer?", "completion": "ಒಳ್ಳೆ ಲಾಯರ್ ಯಾರಾದ್ರೂ ಗೊತ್ತಿದ್ರೆ ಹೇಳ್ತಿರಾ?"}
+{"prompt": "Is the AC working?", "completion": "ಎಸಿ ಕೆಲಸ ಮಾಡ್ತಿದ್ಯಾ?"}
+{"prompt": "Is the geyser working?", "completion": "ಗೀಸರ್ ಕೆಲಸ ಮಾಡ್ತಿದ್ಯಾ?"}
+{"prompt": "Is the fridge working?", "completion": "ಫ್ರಿಜ್ ಕೆಲಸ ಮಾಡ್ತಿದ್ಯಾ?"}
+{"prompt": "Is the TV working?", "completion": "ಟಿವಿ ಕೆಲಸ ಮಾಡ್ತಿದ್ಯಾ?"}
+{"prompt": "Is the Wi-Fi working?", "completion": "ವೈಫೈ ಕೆಲಸ ಮಾಡ್ತಿದ್ಯಾ?"}
+{"prompt": "Is the washing machine working?", "completion": "ವಾಷಿಂಗ್ ಮೆಷಿನ್ ಕೆಲಸ ಮಾಡ್ತಿದ್ಯಾ?"}
+{"prompt": "Is the mixer working?", "completion": "ಮಿಕ್ಸಿ ಕೆಲಸ ಮಾಡ್ತಿದ್ಯಾ?"}
+{"prompt": "Is the induction stove working?", "completion": "ಇಂಡಕ್ಷನ್ ಸ್ಟವ್ ಕೆಲಸ ಮಾಡ್ತಿದ್ಯಾ?"}
+{"prompt": "Is the lift working?", "completion": "ಲಿಫ್ಟ್ ಕೆಲಸ ಮಾಡ್ತಿದ್ಯಾ?"}
+{"prompt": "Is the water pump working?", "completion": "ವಾಟರ್ ಪಂಪ್ ಕೆಲಸ ಮಾಡ್ತಿದ್ಯಾ?"}
+{"prompt": "Is the doorbell working?", "completion": "ಡೋರ್‌ಬೆಲ್ ಕೆಲಸ ಮಾಡ್ತಿದ್ಯಾ?"}
+{"prompt": "The AC is not working.", "completion": "ಎಸಿ ಕೆಲಸ ಮಾಡ್ತಿಲ್ಲ."}
+{"prompt": "The geyser is not working.", "completion": "ಗೀಸರ್ ಕೆಲಸ ಮಾಡ್ತಿಲ್ಲ."}
+{"prompt": "The fridge is not working.", "completion": "ಫ್ರಿಜ್ ಕೆಲಸ ಮಾಡ್ತಿಲ್ಲ."}
+{"prompt": "The TV is not working.", "completion": "ಟಿವಿ ಕೆಲಸ ಮಾಡ್ತಿಲ್ಲ."}
+{"prompt": "The Wi-Fi is not working.", "completion": "ವೈಫೈ ಕೆಲಸ ಮಾಡ್ತಿಲ್ಲ."}
+{"prompt": "The washing machine is not working.", "completion": "ವಾಷಿಂಗ್ ಮೆಷಿನ್ ಕೆಲಸ ಮಾಡ್ತಿಲ್ಲ."}
+{"prompt": "The mixer is not working.", "completion": "ಮಿಕ್ಸಿ ಕೆಲಸ ಮಾಡ್ತಿಲ್ಲ."}
+{"prompt": "The induction stove is not working.", "completion": "ಇಂಡಕ್ಷನ್ ಸ್ಟವ್ ಕೆಲಸ ಮಾಡ್ತಿಲ್ಲ."}
+{"prompt": "The lift is not working.", "completion": "ಲಿಫ್ಟ್ ಕೆಲಸ ಮಾಡ್ತಿಲ್ಲ."}
+{"prompt": "The water pump is not working.", "completion": "ವಾಟರ್ ಪಂಪ್ ಕೆಲಸ ಮಾಡ್ತಿಲ್ಲ."}
+{"prompt": "The doorbell is not working.", "completion": "ಡೋರ್‌ಬೆಲ್ ಕೆಲಸ ಮಾಡ್ತಿಲ್ಲ."}
+{"prompt": "Can you fix the AC?", "completion": "ಎಸಿ ರಿಪೇರಿ ಮಾಡ್ತಿರಾ?"}
+{"prompt": "Can you fix the geyser?", "completion": "ಗೀಸರ್ ರಿಪೇರಿ ಮಾಡ್ತಿರಾ?"}
+{"prompt": "Can you fix the fridge?", "completion": "ಫ್ರಿಜ್ ರಿಪೇರಿ ಮಾಡ್ತಿರಾ?"}
+{"prompt": "Can you fix the TV?", "completion": "ಟಿವಿ ರಿಪೇರಿ ಮಾಡ್ತಿರಾ?"}
+{"prompt": "Can you fix the Wi-Fi?", "completion": "ವೈಫೈ ರಿಪೇರಿ ಮಾಡ್ತಿರಾ?"}
+{"prompt": "Can you fix the washing machine?", "completion": "ವಾಷಿಂಗ್ ಮೆಷಿನ್ ರಿಪೇರಿ ಮಾಡ್ತಿರಾ?"}
+{"prompt": "Can you fix the mixer?", "completion": "ಮಿಕ್ಸಿ ರಿಪೇರಿ ಮಾಡ್ತಿರಾ?"}
+{"prompt": "Can you fix the induction stove?", "completion": "ಇಂಡಕ್ಷನ್ ಸ್ಟವ್ ರಿಪೇರಿ ಮಾಡ್ತಿರಾ?"}
+{"prompt": "Can you fix the lift?", "completion": "ಲಿಫ್ಟ್ ರಿಪೇರಿ ಮಾಡ್ತಿರಾ?"}
+{"prompt": "Can you fix the water pump?", "completion": "ವಾಟರ್ ಪಂಪ್ ರಿಪೇರಿ ಮಾಡ್ತಿರಾ?"}
+{"prompt": "Can you fix the doorbell?", "completion": "ಡೋರ್‌ಬೆಲ್ ರಿಪೇರಿ ಮಾಡ್ತಿರಾ?"}
+{"prompt": "I need two tickets.", "completion": "ನನಗೆ ಎರಡು ಟಿಕೆಟ್ ಬೇಕು."}
+{"prompt": "I need three tickets.", "completion": "ನನಗೆ ಮೂರು ಟಿಕೆಟ್ ಬೇಕು."}
+{"prompt": "I need four tickets.", "completion": "ನನಗೆ ನಾಲ್ಕು ಟಿಕೆಟ್ ಬೇಕು."}
+{"prompt": "I need five tickets.", "completion": "ನನಗೆ ಐದು ಟಿಕೆಟ್ ಬೇಕು."}
+{"prompt": "I need six tickets.", "completion": "ನನಗೆ ಆರು ಟಿಕೆಟ್ ಬೇಕು."}
+{"prompt": "I need seven tickets.", "completion": "ನನಗೆ ಏಳು ಟಿಕೆಟ್ ಬೇಕು."}
+{"prompt": "I need eight tickets.", "completion": "ನನಗೆ ಎಂಟು ಟಿಕೆಟ್ ಬೇಕು."}
+{"prompt": "I need nine tickets.", "completion": "ನನಗೆ ಒಂಬತ್ತು ಟಿಕೆಟ್ ಬೇಕು."}
+{"prompt": "I need ten tickets.", "completion": "ನನಗೆ ಹತ್ತು ಟಿಕೆಟ್ ಬೇಕು."}
+{"prompt": "Can you give me two plates of idli?", "completion": "ಎರಡು ಪ್ಲೇಟ್ ಇಡ್ಲಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me three plates of idli?", "completion": "ಮೂರು ಪ್ಲೇಟ್ ಇಡ್ಲಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me four plates of idli?", "completion": "ನಾಲ್ಕು ಪ್ಲೇಟ್ ಇಡ್ಲಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me five plates of idli?", "completion": "ಐದು ಪ್ಲೇಟ್ ಇಡ್ಲಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me six plates of idli?", "completion": "ಆರು ಪ್ಲೇಟ್ ಇಡ್ಲಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me seven plates of idli?", "completion": "ಏಳು ಪ್ಲೇಟ್ ಇಡ್ಲಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me eight plates of idli?", "completion": "ಎಂಟು ಪ್ಲೇಟ್ ಇಡ್ಲಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me nine plates of idli?", "completion": "ಒಂಬತ್ತು ಪ್ಲೇಟ್ ಇಡ್ಲಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Can you give me ten plates of idli?", "completion": "ಹತ್ತು ಪ್ಲೇಟ್ ಇಡ್ಲಿ ಕೊಡ್ತಿರಾ?"}
+{"prompt": "Is the shop open on Monday?", "completion": "ಸೋಮವಾರ ಶಾಪ್ ಓಪನ್ ಇರುತ್ತಾ?"}
+{"prompt": "Is the shop open on Tuesday?", "completion": "ಮಂಗಳವಾರ ಶಾಪ್ ಓಪನ್ ಇರುತ್ತಾ?"}
+{"prompt": "Is the shop open on Wednesday?", "completion": "ಬುಧವಾರ ಶಾಪ್ ಓಪನ್ ಇರುತ್ತಾ?"}
+{"prompt": "Is the shop open on Thursday?", "completion": "ಗುರುವಾರ ಶಾಪ್ ಓಪನ್ ಇರುತ್ತಾ?"}
+{"prompt": "Is the shop open on Friday?", "completion": "ಶುಕ್ರವಾರ ಶಾಪ್ ಓಪನ್ ಇರುತ್ತಾ?"}
+{"prompt": "Is the shop open on Saturday?", "completion": "ಶನಿವಾರ ಶಾಪ್ ಓಪನ್ ಇರುತ್ತಾ?"}
+{"prompt": "Is the shop open on Sunday?", "completion": "ಭಾನುವಾರ ಶಾಪ್ ಓಪನ್ ಇರುತ್ತಾ?"}
+{"prompt": "Can you come on Monday?", "completion": "ಸೋಮವಾರ ಬರ್ತಿರಾ?"}
+{"prompt": "Can you come on Tuesday?", "completion": "ಮಂಗಳವಾರ ಬರ್ತಿರಾ?"}
+{"prompt": "Can you come on Wednesday?", "completion": "ಬುಧವಾರ ಬರ್ತಿರಾ?"}
+{"prompt": "Can you come on Thursday?", "completion": "ಗುರುವಾರ ಬರ್ತಿರಾ?"}
+{"prompt": "Can you come on Friday?", "completion": "ಶುಕ್ರವಾರ ಬರ್ತಿರಾ?"}
+{"prompt": "Can you come on Saturday?", "completion": "ಶನಿವಾರ ಬರ್ತಿರಾ?"}
+{"prompt": "Can you come on Sunday?", "completion": "ಭಾನುವಾರ ಬರ್ತಿರಾ?"}
+{"prompt": "I will come on Monday.", "completion": "ನಾನು ಸೋಮವಾರ ಬರ್ತಿನಿ."}
+{"prompt": "I will come on Tuesday.", "completion": "ನಾನು ಮಂಗಳವಾರ ಬರ್ತಿನಿ."}
+{"prompt": "I will come on Wednesday.", "completion": "ನಾನು ಬುಧವಾರ ಬರ್ತಿನಿ."}
+{"prompt": "I will come on Thursday.", "completion": "ನಾನು ಗುರುವಾರ ಬರ್ತಿನಿ."}
+{"prompt": "I will come on Friday.", "completion": "ನಾನು ಶುಕ್ರವಾರ ಬರ್ತಿನಿ."}
+{"prompt": "I will come on Saturday.", "completion": "ನಾನು ಶನಿವಾರ ಬರ್ತಿನಿ."}
+{"prompt": "I will come on Sunday.", "completion": "ನಾನು ಭಾನುವಾರ ಬರ್ತಿನಿ."}
